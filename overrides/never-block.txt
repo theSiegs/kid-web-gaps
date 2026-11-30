@@ -44,6 +44,7 @@ chatlayer.ai  # AI: Customer service bot builder.
 chatling.ai  # AI: Customer support chatbot builder.
 chaton.ai  # AI: General AI assistant app.
 chatsimple.ai  # AI: Business website chatbot tool.
+chatslide.ai  # AI: It is a presentation tool, not an AI companion.
 chatsupport.chat  # AI: Customer support tool.
 chatterfy.ai  # AI: Business chatbot solution.
 chatvusyon.ai  # AI: General AI tool.
@@ -182,6 +183,7 @@ waifulabs.com  # AI: Anime character generation tool, not an AI chat service.
 wlvpn.com  # AI: Commercial VPN service infrastructure and signup portal.
 x-cdn-static.com  # infrastructure / CDN / random host (not a site)
 xbox-dns.ru  # DNS resolver / DoH endpoint (not a site)
+xxvnaigfd.cc  # AI: Infrastructure domain, not an actual user-facing AI chat service.
 yeschat.ai  # AI: General AI assistant aggregator, not a character chat companion.
 yg5sjx5kzy.com  # infrastructure / CDN / random host (not a site)
 zijieapi.com  # CDN / API / tracking host of a social network (not navigated)
