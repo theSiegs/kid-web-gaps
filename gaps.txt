@@ -1,4 +1,4 @@
-# kid-web-gaps 2026-11-30: 431 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2026-12-02: 431 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list.
 # License: GPL-3.0. Source and overrides: github.com/theSiegs/kid-web-gaps
@@ -24,6 +24,7 @@ afun.mx
 agnai.chat
 aifriends.cc
 aigirlfriend69.com
+aigirlfriends.ai
 ainsfw.ai
 alltheinternet.com
 allwyn.cz
@@ -115,7 +116,6 @@ dzen.ru
 e-hentai.org
 ecuabet.com
 eksisozluk.com
-elephantbet.co.mz
 evo-games.com
 expressvpn.com
 facebook.com
@@ -138,7 +138,6 @@ fotostrana.ru
 fozekikikiminu.com
 gamemania.co.ke
 ganamosbet.net
-ganamosnet.info
 ganamosonline.com
 genspicy.ai
 gigablast.io
@@ -149,6 +148,7 @@ goldbet.it
 goojara.to
 gptgirlfriend.online
 grass.io
+greentrafsa.com
 grep.vim.wtf
 gzone.ph
 h4g3z1-nosafesearch.web.app
@@ -179,6 +179,7 @@ jumpjump.io
 kalshi.com
 kdreams.jp
 kindroid.ai
+kinkchat.ai
 kinogo.ec
 kinogo.online
 ladbrokes.com
@@ -196,7 +197,6 @@ lk21official.cc
 lookmovie2.to
 loteriadehoy.com
 loteriasyapuestas.es
-lotoven.com
 lottomatica.it
 lusychat.ai
 lx.vern.cc
@@ -238,7 +238,6 @@ nordvpn.com
 nustargame.com
 nyaa.si
 o5.gg
-oasisnet.app
 odibets.com
 odysee.com
 offtheradar.info
@@ -284,6 +283,7 @@ replika.com
 retifo.com
 rezka.ag
 risuai.xyz
+rm358.com
 roleplay.chat
 roleplay.co.uk
 romsfun.com
