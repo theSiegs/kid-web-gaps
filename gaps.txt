@@ -1,11 +1,10 @@
-# kid-web-gaps 2026-12-02: 431 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2026-12-03: 426 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list.
 # License: GPL-3.0. Source and overrides: github.com/theSiegs/kid-web-gaps
 100searchengines.com
 123moviesfree.net
 1337x.to
-1jugarbet.com
 4chan.org
 4pda.to
 4shared.com
@@ -49,7 +48,6 @@ arionplay.com
 ay267.com
 babechat.ai
 baidu.com
-bet30.fans
 bet365.com
 bet365.gr
 bet365.it
@@ -66,7 +64,6 @@ betpawa.cd
 betpawa.cm
 betpawa.co.ke
 betpawa.co.tz
-betpawa.co.zm
 betpawa.com
 betpawa.mw
 betpawa.ug
@@ -135,7 +132,6 @@ fitgirl-repacks.site
 fon.bet
 forebet.com
 fotostrana.ru
-fozekikikiminu.com
 gamemania.co.ke
 ganamosbet.net
 ganamosonline.com
@@ -148,7 +144,6 @@ goldbet.it
 goojara.to
 gptgirlfriend.online
 grass.io
-greentrafsa.com
 grep.vim.wtf
 gzone.ph
 h4g3z1-nosafesearch.web.app
@@ -235,6 +230,7 @@ nhentai.net
 ninogaming.com
 nomi.ai
 nordvpn.com
+nsfwcharai.com
 nustargame.com
 nyaa.si
 o5.gg
@@ -410,7 +406,6 @@ waifubitches.com
 waifulab.net
 waifuoverlord.com
 watchanimeworld.one
-webshare.io
 weebcentral.com
 wg.vern.cc
 wgl.frail.duckdns.org
