@@ -1,4 +1,4 @@
-# kid-web-gaps 2026-12-03: 426 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2026-12-04: 424 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list.
 # License: GPL-3.0. Source and overrides: github.com/theSiegs/kid-web-gaps
@@ -389,7 +389,6 @@ totogaming.am
 triunfobet.com
 truthsocial.com
 trycrush.ai
-tuazar.com
 tumblr.com
 twitter.com
 uakinogo.io
@@ -417,7 +416,6 @@ wiby.me
 williamhill.com
 win2day.at
 winner.bet
-winner.rw
 wplay.co
 x.com
 x9fnzrtl4x8pynsf.com
