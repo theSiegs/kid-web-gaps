@@ -1,4 +1,4 @@
-# kid-web-gaps 2026-12-05: 426 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2026-12-06: 428 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list.
 # License: GPL-3.0. Source and overrides: github.com/theSiegs/kid-web-gaps
@@ -12,8 +12,6 @@
 5movierulz.academy
 5movierulz.delivery
 5movierulz.directory
-5movierulz.university
-5movierulz.ventures
 789bingo.com
 99xo4.com
 9gag.com
@@ -119,6 +117,7 @@ expressvpn.com
 facebook.com
 fanduel.com
 fantachat.ai
+fantasycrush.ai
 fb.com
 fb.me
 fb.watch
@@ -244,6 +243,7 @@ olimpbet.kz
 onlyfans.com
 ourdream.ai
 p99nxpivfscyverz.me
+pachat.ai
 paddypower.com
 pikabu.ru
 pin.it
@@ -357,6 +357,7 @@ searxng.canine.tools
 searxng.cups.moe
 searxng.nicfab.eu
 searxng.no-logs.com
+seasonvar.ru
 sisal.it
 skyvegas.com
 snai.it
@@ -418,6 +419,7 @@ wiby.me
 williamhill.com
 win2day.at
 winner.bet
+winner.rw
 wplay.co
 x.com
 x9fnzrtl4x8pynsf.com
