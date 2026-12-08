@@ -1,10 +1,12 @@
-# kid-web-gaps 2026-12-06: 428 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2026-12-08: 426 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list.
 # License: GPL-3.0. Source and overrides: github.com/theSiegs/kid-web-gaps
 100searchengines.com
 123moviesfree.net
 1337x.to
+1win.com
+37games.com
 4chan.org
 4pda.to
 4shared.com
@@ -43,7 +45,6 @@ apuestatotal.com
 archiveofourown.org
 arenaplus.ph
 arionplay.com
-atg.se
 ay267.com
 babechat.ai
 baidu.com
@@ -61,7 +62,6 @@ betking.com
 betmexico.mx
 betpawa.cd
 betpawa.cm
-betpawa.co.ke
 betpawa.co.tz
 betpawa.com
 betpawa.mw
@@ -90,6 +90,7 @@ charstar.ai
 chub.ai
 cochat.ai
 coral.co.uk
+crocobet.com
 crowncoinscasino.com
 croxyproxy.com
 crushie.ai
@@ -123,10 +124,8 @@ fb.me
 fb.watch
 fdj.fr
 fdown.net
-filmyfly.bingo
 filmyfly.broker
 filmyfly.care
-filmyfly.sale
 find.xenorio.xyz
 fitgirl-repacks.site
 fon.bet
@@ -210,7 +209,6 @@ mirtesen.ru
 misli.az
 moescape.ai
 monstercrawler.com
-moviezda.com
 moviezda.net
 msport.com
 muah.ai
@@ -400,6 +398,7 @@ utorrent.com
 veikkaus.fi
 videy.co
 vidmateapp.com
+vimm.net
 vivochat.ai
 vk.com
 vk.ru
@@ -419,7 +418,6 @@ wiby.me
 williamhill.com
 win2day.at
 winner.bet
-winner.rw
 wplay.co
 x.com
 x9fnzrtl4x8pynsf.com
