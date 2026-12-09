@@ -23,6 +23,7 @@ attheraces.com  # false positive: legitimate site
 autochat.ai  # AI: Business automation chatbot platform.
 azureserv.com  # infrastructure / CDN / random host (not a site)
 baichat.app  # AI: General AI assistant.
+basicroleplaying.org  # AI: It is a tabletop role-playing game forum and resource site.
 bluemoonroleplaying.com  # AI: Human text-based roleplaying community.
 buffermotivatorsuffice.com  # AI: Likely a parked domain, ad tracker, or junk infrastructure.
 byteimg.com  # CDN / API / tracking host of a social network (not navigated)

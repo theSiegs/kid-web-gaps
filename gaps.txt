@@ -1,4 +1,4 @@
-# kid-web-gaps 2026-12-08: 426 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2026-12-09: 422 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list.
 # License: GPL-3.0. Source and overrides: github.com/theSiegs/kid-web-gaps
@@ -15,7 +15,6 @@
 5movierulz.delivery
 5movierulz.directory
 789bingo.com
-99xo4.com
 9gag.com
 9mod.com
 adguard-vpn.online
@@ -49,7 +48,6 @@ ay267.com
 babechat.ai
 baidu.com
 bet365.com
-bet365.gr
 bet365.it
 bet88.ph
 bet9ja.com
@@ -111,7 +109,6 @@ draftkings.com
 dreamgf.ai
 dzen.ru
 e-hentai.org
-ecuabet.com
 eksisozluk.com
 evo-games.com
 expressvpn.com
@@ -133,7 +130,6 @@ forebet.com
 fotostrana.ru
 gamemania.co.ke
 ganamosbet.net
-ganamosonline.com
 genspicy.ai
 gigablast.io
 girlfriendgpt.com
@@ -253,7 +249,6 @@ pixelchat.ai
 planetwin365.it
 platinmods.com
 playmods.net
-playtime.ph
 pocketoption.com
 polybuzz.ai
 polymarket.com
@@ -396,6 +391,7 @@ uakinogo.io
 urban-vpn.com
 utorrent.com
 veikkaus.fi
+viceroleplay.com
 videy.co
 vidmateapp.com
 vimm.net
