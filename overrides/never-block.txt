@@ -62,6 +62,7 @@ dnspod.com  # DNS resolver / DoH endpoint (not a site)
 doh.pub  # DNS resolver / DoH endpoint (not a site)
 douyincdn.com  # CDN / API / tracking host of a social network (not navigated)
 douyinpic.com  # CDN / API / tracking host of a social network (not navigated)
+douyinstatic.com  # AI: Content delivery network host, not navigable.
 douyinvod.com  # CDN / API / tracking host of a social network (not navigated)
 dtscout.com  # ad network / tracker (not a site)
 edgechat.ai  # AI: General AI assistant.
@@ -151,6 +152,7 @@ snapkit.com  # CDN / API / tracking host of a social network (not navigated)
 snssdk.com  # CDN / API / tracking host of a social network (not navigated)
 soax.com  # enterprise/school VPN or dev tool, not a kid workaround
 solsroleplay.com  # AI: Gaming community roleplay.
+spicyapi.ai  # AI: API infrastructure for developers, not a chat service.
 sportinglife.com  # false positive: legitimate site
 sportingnews.com  # false positive: legitimate site
 srgchat.chat  # AI: General chat platform.

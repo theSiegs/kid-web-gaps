@@ -1,15 +1,8 @@
 # Awaiting a human decision: move each line to always-block.txt or never-block.txt.
-1jugarbet.com  # new in gambling.mini, not reviewed yet
 1x-cricketwin2.com  # new in gambling.mini, not reviewed yet
-betpawa.co.zm  # new in gambling.mini, not reviewed yet
 chatmodel.ai  # new in ai_companion, not reviewed yet
 chatspot.ai  # new in ai_companion, not reviewed yet
 coolrom.com  # new in anti.piracy, not reviewed yet
-elephantbet.co.mz  # new in gambling.mini, not reviewed yet
-ganamosnet.info  # new in gambling.mini, not reviewed yet
 greentrafsa.com  # new in gambling.mini, not reviewed yet
-lotoven.com  # new in gambling.mini, not reviewed yet
 mywaifulist.moe  # new in ai_companion, not reviewed yet
-oasisnet.app  # new in gambling.mini, not reviewed yet
 waifu.cz  # new in ai_companion, not reviewed yet
-winner.rw  # new in gambling.mini, not reviewed yet

@@ -1,4 +1,4 @@
-# kid-web-gaps 2026-12-09: 422 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2026-12-10: 425 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list.
 # License: GPL-3.0. Source and overrides: github.com/theSiegs/kid-web-gaps
@@ -6,7 +6,6 @@
 123moviesfree.net
 1337x.to
 1win.com
-37games.com
 4chan.org
 4pda.to
 4shared.com
@@ -15,6 +14,7 @@
 5movierulz.delivery
 5movierulz.directory
 789bingo.com
+8888.bg
 9gag.com
 9mod.com
 adguard-vpn.online
@@ -35,11 +35,11 @@ aniwaves.ru
 aniworld.to
 ankergames.net
 annas-archive.gl
+apkaward.com
 apkpure.com
 apkpure.net
 apkvision.org
 aptoide.com
-apuestasroyal.com
 apuestatotal.com
 archiveofourown.org
 arenaplus.ph
@@ -115,7 +115,6 @@ expressvpn.com
 facebook.com
 fanduel.com
 fantachat.ai
-fantasycrush.ai
 fb.com
 fb.me
 fb.watch
@@ -127,6 +126,7 @@ find.xenorio.xyz
 fitgirl-repacks.site
 fon.bet
 forebet.com
+fortebet.ug
 fotostrana.ru
 gamemania.co.ke
 ganamosbet.net
@@ -205,6 +205,7 @@ mirtesen.ru
 misli.az
 moescape.ai
 monstercrawler.com
+motiongirl.ai
 moviezda.net
 msport.com
 muah.ai
@@ -262,7 +263,6 @@ privateinternetaccess.com
 proxyium.com
 proxysite.com
 pscp.tv
-psiphon.ca
 ptgaming.ph
 pump.fun
 quora.com
@@ -278,6 +278,7 @@ roleplay.chat
 roleplay.co.uk
 romsfun.com
 romsgames.net
+roshy.tv
 rosychat.ai
 rutracker.org
 s.tokhmi.xyz
@@ -370,6 +371,7 @@ stoiximan.gr
 storysaver.net
 suche.tromdienste.de
 superbet.ro
+superpsx.com
 supersportbet.com
 surfshark.com
 szerencsejatek.hu
@@ -390,6 +392,7 @@ twitter.com
 uakinogo.io
 urban-vpn.com
 utorrent.com
+vegamovies.lease
 veikkaus.fi
 viceroleplay.com
 videy.co
