@@ -1,10 +1,11 @@
-# kid-web-gaps 2026-12-10: 425 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2026-12-11: 424 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list.
 # License: GPL-3.0. Source and overrides: github.com/theSiegs/kid-web-gaps
 100searchengines.com
 123moviesfree.net
 1337x.to
+1jugarbet.com
 1win.com
 4chan.org
 4pda.to
@@ -31,7 +32,6 @@ andisearch.com
 anikoto.cz
 anikototv.to
 animepahe.pw
-aniwaves.ru
 aniworld.to
 ankergames.net
 annas-archive.gl
@@ -97,7 +97,6 @@ crystalbet.com
 cv666.net
 demonii.com
 dhlottery.co.kr
-discord.com
 discord.gg
 discordapp.com
 dler.org
