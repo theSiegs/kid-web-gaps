@@ -1,4 +1,4 @@
-# kid-web-gaps 2026-12-11: 424 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2026-12-12: 422 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list.
 # License: GPL-3.0. Source and overrides: github.com/theSiegs/kid-web-gaps
@@ -310,7 +310,6 @@ search.in.projectsegfau.lt
 search.internetsucks.net
 search.ipsys.bf
 search.kokomo.cloud
-search.laksith.dev
 search.minus27315.dev
 search.modalogi.com
 search.oh64.moe
@@ -345,7 +344,6 @@ searx.si
 searx.space
 searx.work
 searx.zapashcanon.fr
-searxng.biz
 searxng.canine.tools
 searxng.cups.moe
 searxng.nicfab.eu
