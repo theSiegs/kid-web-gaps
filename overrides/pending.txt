@@ -1,8 +1,15 @@
 # Awaiting a human decision: move each line to always-block.txt or never-block.txt.
 1x-cricketwin2.com  # new in gambling.mini, not reviewed yet
+5movierulz.dentist  # new in anti.piracy, not reviewed yet
+5movierulz.diamonds  # new in anti.piracy, not reviewed yet
+5movierulz.holdings  # new in anti.piracy, not reviewed yet
+5movierulz.supplies  # new in anti.piracy, not reviewed yet
 chatmodel.ai  # new in ai_companion, not reviewed yet
 chatspot.ai  # new in ai_companion, not reviewed yet
 coolrom.com  # new in anti.piracy, not reviewed yet
+filmyfly.gift  # new in anti.piracy, not reviewed yet
+filmyfly.haus  # new in anti.piracy, not reviewed yet
 greentrafsa.com  # new in gambling.mini, not reviewed yet
 mywaifulist.moe  # new in ai_companion, not reviewed yet
+playinmatch88.com  # new in gambling.mini, not reviewed yet
 waifu.cz  # new in ai_companion, not reviewed yet
