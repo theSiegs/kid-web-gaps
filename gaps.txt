@@ -1,4 +1,4 @@
-# kid-web-gaps 2026-12-13: 423 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2026-12-15: 437 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list.
 # License: GPL-3.0. Source and overrides: github.com/theSiegs/kid-web-gaps
@@ -14,6 +14,8 @@
 5movierulz.academy
 5movierulz.delivery
 5movierulz.directory
+5movierulz.financial
+5movierulz.furniture
 789bingo.com
 8888.bg
 9gag.com
@@ -60,6 +62,7 @@ betmexico.mx
 betpawa.cd
 betpawa.cm
 betpawa.co.tz
+betpawa.co.zm
 betpawa.com
 betpawa.mw
 betpawa.ug
@@ -108,6 +111,7 @@ dreamgf.ai
 dzen.ru
 e-hentai.org
 eksisozluk.com
+elephantbet.co.mz
 evo-games.com
 expressvpn.com
 facebook.com
@@ -120,6 +124,9 @@ fdj.fr
 fdown.net
 filmyfly.broker
 filmyfly.care
+filmyfly.direct
+filmyfly.fish
+filmyfly.kred
 find.xenorio.xyz
 fitgirl-repacks.site
 fon.bet
@@ -129,6 +136,7 @@ fotostrana.ru
 gaisexhihi.com
 gamemania.co.ke
 ganamosbet.net
+ganamosnet.info
 genspicy.ai
 gigablast.io
 girlfriendgpt.com
@@ -168,6 +176,7 @@ jumpjump.io
 kalshi.com
 kdreams.jp
 kindroid.ai
+kingdeportes.com
 kinkchat.ai
 kinogo.ec
 kinogo.online
@@ -187,6 +196,7 @@ lk21official.cc
 lookmovie2.to
 loteriadehoy.com
 loteriasyapuestas.es
+lotoven.com
 lottomatica.it
 lusychat.ai
 lx.vern.cc
@@ -229,6 +239,7 @@ nsfwcharai.com
 nustargame.com
 nyaa.si
 o5.gg
+oasisnet.app
 odibets.com
 odysee.com
 offtheradar.info
@@ -249,6 +260,7 @@ pixai.art
 pixelchat.ai
 planetwin365.it
 platinmods.com
+playinboss.com
 playmods.net
 pocketoption.com
 polybuzz.ai
@@ -271,6 +283,7 @@ redd.it
 reddit.com
 replika.com
 retifo.com
+retro-roleplay.ch
 rezka.ag
 risuai.xyz
 rm358.com
@@ -355,7 +368,6 @@ skyvegas.com
 snai.it
 snapchat.com
 snapsave.app
-spicyai.space
 spicychat.ai
 spicylab.ai
 sportpesa.com
@@ -398,6 +410,7 @@ vidmateapp.com
 vimm.net
 vivochat.ai
 vk.com
+vk.me
 vk.ru
 vkontakte.ru
 waifubitches.com
@@ -415,6 +428,7 @@ wiby.me
 williamhill.com
 win2day.at
 winner.bet
+winner.rw
 wplay.co
 x.com
 x9fnzrtl4x8pynsf.com
