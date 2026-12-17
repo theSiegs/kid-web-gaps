@@ -5,6 +5,8 @@ top-1M ranking, plus AI companion / character role-play chat sites found by name
 maintained list of those exists; every name hit goes through the review below). Then:
   - drop non-navigable infrastructure (DNS resolvers, CDNs, API hosts) and anything in overrides/never-block.txt
   - add overrides/always-block.txt
+  - a published domain that leaves the sources stays for GRACE_DAYS first (state/missing-since.json), so an
+    upstream hiccup or a site hovering at a rank cut-off doesn't switch blocking on and off
   - domains that are new since the last build go through an optional AI review (Gemini, if GEMINI_API_KEY is
     set): keep -> published, drop -> recorded in never-block.txt with the reason, review -> overrides/pending.txt
     for a human. Without a key, new domains wait in pending.txt; nothing new is published unreviewed.
@@ -21,6 +23,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -28,6 +31,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 HAGEZI = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/{}-onlydomains.txt"
 TRANCO = "https://tranco-list.eu/top-1m.csv.zip"
+TRANCO_MIN_ROWS = 900_000  # fewer means a broken download: stop rather than shrink the list
 # category -> Tranco rank cut-off (None = keep the whole list)
 CATEGORIES = {
     "nosafesearch": None,           # search engines that can't enforce SafeSearch
@@ -59,6 +63,10 @@ AI_COMPANION_TLD_NAME = re.compile(
     r"chat|char|girl|boy|friend|companion|crush|lover|spicy|nsfw|waifu|dating|"
     r"(?:^|-)(?:ai|my)?[gb]f(?:-|$)|(?:^|-)rp(?:-|$)"
 )
+# Second source of candidates: HaGeZi's nsfw list holds many brand-named companion services the name patterns
+# can't find. Its domains on these TLDs (within AI_COMPANION_CUT) go to the same review.
+AI_COMPANION_NSFW = "nsfw"
+AI_COMPANION_NSFW_TLD = re.compile(r"\.(?:ai|chat|bot)$")
 # Sent to the review although the name doesn't match: hosts user-made character bots next to general assistants
 AI_COMPANION_EXTRA = {"poe.com"}
 # General AI assistants: never candidates of this category (subdomains included), whatever a review would say
@@ -67,6 +75,8 @@ AI_ASSISTANTS = {
     "perplexity.ai", "meta.ai", "grok.com", "x.ai",
 }
 MAX_DOMAINS = 2_000  # safety cap; Family Link list limits are unknown
+GRACE_DAYS = 14  # a published domain missing from the sources stays this long before it is removed
+NOT_REVIEWED = "not reviewed yet"  # pending note of a domain the AI never answered for: asked again next run
 INFRA = re.compile(
     r"(^|[.-])(cdn|static|api|edge|img|images|media|assets|dns|resolver|cloudfront|akamai|fbcdn|ytimg|gstatic|doh)([.-]|\d|$)"
 )
@@ -75,10 +85,49 @@ GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{}:generat
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL") or "gemini-flash-lite-latest"
 
 
-def fetch(url: str) -> bytes:
+def warn(msg: str) -> None:
+    """Print a warning; on GitHub Actions it also shows on the run page."""
+    print(f"::warning::{msg}" if os.environ.get("GITHUB_ACTIONS") else f"warning: {msg}", file=sys.stderr)
+
+
+def fetch(url: str, tries: int = 3) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": "kid-web-gaps/1.0 (+github.com/theSiegs/kid-web-gaps)"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        return r.read()
+    for attempt in range(1, tries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return r.read()
+        except Exception as err:
+            if attempt == tries:
+                raise
+            print(f"fetch {url} failed ({err}), retrying", file=sys.stderr)
+            time.sleep(10 * attempt)
+    raise AssertionError("unreachable")
+
+
+def parse_hagezi(text: str, name: str) -> list[str]:
+    """Domains of a HaGeZi onlydomains list. Raises ValueError when the file has fewer entries than its own
+    '# Number of entries' header says (a cut-off download), so a bad day never empties a category."""
+    lines = [ln.strip().lower() for ln in text.splitlines()]
+    doms = [ln for ln in lines if ln and not ln.startswith("#")]
+    m = re.search(r"^# Number of entries:\s*(\d+)", text, re.M)
+    if not m:
+        raise ValueError(f"HaGeZi {name}: no '# Number of entries' header (not a list file?)")
+    expected = int(m.group(1))
+    if expected == 0 or len(doms) < expected * 0.99:
+        raise ValueError(f"HaGeZi {name}: {len(doms)} entries, header says {expected} (truncated download?)")
+    return doms
+
+
+def parse_tranco(data: bytes) -> dict[str, int]:
+    rank: dict[str, int] = {}
+    with zipfile.ZipFile(io.BytesIO(data)) as z:
+        with z.open(z.namelist()[0]) as f:
+            for row in csv.reader(io.TextIOWrapper(f, encoding="utf-8")):
+                if len(row) == 2 and row[0].isdigit():
+                    rank[row[1].strip().lower()] = int(row[0])
+    if len(rank) < TRANCO_MIN_ROWS:
+        raise ValueError(f"Tranco: {len(rank)} rows, expected about 1M (truncated download?)")
+    return rank
 
 
 def read_list(path: Path) -> dict[str, str]:
@@ -129,7 +178,9 @@ REVIEW_PROMPTS = {
         "For each domain decide:\n"
         "- keep: the site is an AI companion, AI girlfriend/boyfriend, or AI character / role-play chat service "
         "a child could open and use;\n"
-        "- drop: anything else, e.g. a general AI assistant (ChatGPT, Gemini, Claude, Copilot, Perplexity and "
+        "- keep also: an AI 'undress' / nude image generator;\n"
+        "- drop: anything else, e.g. a plain porn site or cam site (Chrome's explicit filter covers those), "
+        "a general AI assistant (ChatGPT, Gemini, Claude, Copilot, Perplexity and "
         "their clones), an AI developer tool or customer-support chatbot builder, a chat or dating site with "
         "real people, a role-play game server or forum, an image tool, or a business that just has 'ai', "
         "'chat' or 'character' in its name;\n"
@@ -180,16 +231,29 @@ def gemini_review(items: list[dict]) -> dict[str, dict]:
             headers={"Content-Type": "application/json", "x-goog-api-key": key},
             method="POST",
         )
-        try:
-            with urllib.request.urlopen(req, timeout=120) as r:
-                data = json.load(r)
-            text = data["candidates"][0]["content"]["parts"][0]["text"]
-            for row in json.loads(text):
-                dom = str(row.get("domain", "")).strip().lower()
-                if row.get("decision") in ("keep", "drop", "review") and dom:
-                    results[dom] = {"decision": row["decision"], "reason": str(row.get("reason", ""))[:120]}
-        except Exception as err:  # a failed review leaves the batch for a human
-            print(f"AI review failed for a batch of {len(batch)}: {err}", file=sys.stderr)
+        for attempt in range(1, 4):
+            try:
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    data = json.load(r)
+                results.update(parse_review(data["candidates"][0]["content"]["parts"][0]["text"]))
+                break
+            except Exception as err:
+                if attempt < 3:
+                    time.sleep(20 * attempt)  # mostly 503 "model overloaded": try again shortly
+                else:  # the batch waits in pending.txt and is asked again next run
+                    warn(f"AI review failed for a batch of {len(batch)} ({group}): {err}")
+    return results
+
+
+def parse_review(text: str) -> dict[str, dict]:
+    """The model's JSON answer -> domain -> {decision, reason}; rows without a valid decision are skipped."""
+    results: dict[str, dict] = {}
+    for row in json.loads(text):
+        if not isinstance(row, dict):
+            continue
+        dom = str(row.get("domain", "")).strip().lower()
+        if row.get("decision") in ("keep", "drop", "review") and dom:
+            results[dom] = {"decision": row["decision"], "reason": str(row.get("reason", ""))[:120]}
     return results
 
 
@@ -199,9 +263,14 @@ def is_assistant(dom: str) -> bool:
     return any(".".join(parts[i:]) in AI_ASSISTANTS for i in range(len(parts) - 1))
 
 
-def ai_companion_candidates(rank: dict[str, int]) -> dict[str, int | None]:
-    """Tranco domains within AI_COMPANION_CUT whose name looks like an AI companion / role-play chat site."""
+def ai_companion_candidates(rank: dict[str, int], nsfw: list[str] = ()) -> dict[str, int | None]:
+    """Tranco domains within AI_COMPANION_CUT whose name looks like an AI companion / role-play chat site, plus
+    the HaGeZi nsfw domains on AI_COMPANION_NSFW_TLD within the same cut."""
     out: dict[str, int | None] = {}
+    for dom in nsfw:
+        r = rank.get(dom)
+        if r is not None and r <= AI_COMPANION_CUT and AI_COMPANION_NSFW_TLD.search(dom):
+            out[dom] = r
     for dom, r in rank.items():
         if r > AI_COMPANION_CUT:
             continue
@@ -213,59 +282,54 @@ def ai_companion_candidates(rank: dict[str, int]) -> dict[str, int | None]:
     return {d: r for d, r in out.items() if DOMAIN.match(d) and not INFRA.search(d) and not is_assistant(d)}
 
 
-def main() -> int:
-    never = read_list(ROOT / "overrides" / "never-block.txt")
-    always = read_list(ROOT / "overrides" / "always-block.txt")
-    pending = read_list(ROOT / "overrides" / "pending.txt")
-    previous = read_list(ROOT / "gaps.txt")
-    prev_meta = json.loads((ROOT / "gaps.json").read_text(encoding="utf-8")) if (ROOT / "gaps.json").exists() else {}
+def read_overrides(path: Path) -> dict[str, str]:
+    """read_list, skipping (with a warning) lines that aren't a bare domain such as a URL or a typo."""
+    out = {}
+    for dom, note in read_list(path).items():
+        if DOMAIN.match(dom):
+            out[dom] = note
+        else:
+            warn(f"{path.name}: '{dom}' is not a domain name (write it like example.com); ignored")
+    return out
 
-    rank: dict[str, int] = {}
-    with zipfile.ZipFile(io.BytesIO(fetch(TRANCO))) as z:
-        with z.open(z.namelist()[0]) as f:
-            for r, d in csv.reader(io.TextIOWrapper(f, encoding="utf-8")):
-                rank[d] = int(r)
 
-    candidates: dict[str, dict] = {}
-    for cat, cut in CATEGORIES.items():
-        for line in fetch(HAGEZI.format(cat)).decode("utf-8", "replace").splitlines():
-            dom = line.strip().lower()
-            if not dom or dom.startswith("#") or not DOMAIN.match(dom):
-                continue
-            r = rank.get(dom)
-            if cut is not None and (r is None or r > cut):
-                continue
-            if INFRA.search(dom) or dom in never:
-                continue
-            candidates.setdefault(dom, {"category": cat, "rank": r})
-    for dom, r in ai_companion_candidates(rank).items():
-        if dom not in never:
-            candidates.setdefault(dom, {"category": AI_COMPANION, "rank": r})
-
-    # New = not published last time and not already waiting for a human
-    new = [
-        {"domain": d, **m} for d, m in sorted(candidates.items())
-        if d not in previous and d not in pending and d not in always
-    ]
-    review = gemini_review(new)
-
+def decide(
+    candidates: dict[str, dict], previous: set[str], prev_meta: dict[str, dict], pending: dict[str, str],
+    always: dict[str, str], never: dict[str, str], review: dict[str, dict], missing: dict[str, str],
+    rank: dict[str, int], today: dt.date,
+) -> tuple[dict[str, dict], dict[str, str], dict[str, str], dict[str, str]]:
+    """The publish decision. Returns (published, pending, never, missing) without touching the inputs."""
+    pending, never = dict(pending), dict(never)
     published: dict[str, dict] = {}
     for dom, meta in candidates.items():
         # A domain a human already decided on (always-block) is published below, never sent back for review
-        if dom in pending or dom in always:
+        if dom in always or (dom in pending and not pending[dom].endswith(NOT_REVIEWED)):
             continue
         if dom in previous:
             published[dom] = {**meta, "reason": prev_meta.get(dom, {}).get("reason", "")}
             continue
+        pending.pop(dom, None)
         verdict = review.get(dom)
         if verdict is None:
-            pending[dom] = f"new in {meta['category']}, not reviewed yet"
+            pending[dom] = f"new in {meta['category']}, {NOT_REVIEWED}"
         elif verdict["decision"] == "keep":
             published[dom] = {**meta, "reason": f"AI: {verdict['reason']}"}
         elif verdict["decision"] == "drop":
             never[dom] = f"AI: {verdict['reason']}"
         else:
             pending[dom] = f"AI unsure: {verdict['reason']}"
+    # Published last time but gone from the sources: keep it GRACE_DAYS, so a source outage or a domain
+    # hovering at a rank cut-off doesn't flip blocking on and off. A human decision (never-block, or taking a
+    # line out of always-block) still applies at once.
+    new_missing: dict[str, str] = {}
+    for dom in sorted(previous - set(candidates)):
+        meta = prev_meta.get(dom, {})
+        if dom in never or dom in always or meta.get("category") in (None, "always-block"):
+            continue
+        since = missing.get(dom, today.isoformat())
+        if (today - dt.date.fromisoformat(since)).days < GRACE_DAYS:
+            new_missing[dom] = since
+            published[dom] = {**meta, "rank": rank.get(dom)}
     for dom, note in always.items():
         published[dom] = {"category": "always-block", "rank": rank.get(dom), "reason": note}
     # A pending domain that no longer appears in any source is dropped from pending
@@ -273,14 +337,55 @@ def main() -> int:
     pending = {d: n for d, n in pending.items() if d in candidates and d not in always and d not in never}
 
     if len(published) > MAX_DOMAINS:
+        warn(f"{len(published)} domains exceed MAX_DOMAINS={MAX_DOMAINS}; the lowest-ranked are left out")
         keep = sorted(published, key=lambda d: (published[d]["category"] != "always-block", published[d]["rank"] or 10**9))
         published = {d: published[d] for d in keep[:MAX_DOMAINS]}
+    return published, pending, never, new_missing
 
-    today = dt.date.today().isoformat()
+
+def main() -> int:
+    never = read_list(ROOT / "overrides" / "never-block.txt")
+    always = read_overrides(ROOT / "overrides" / "always-block.txt")
+    pending = read_list(ROOT / "overrides" / "pending.txt")
+    previous = read_list(ROOT / "gaps.txt")
+    prev_meta = json.loads((ROOT / "gaps.json").read_text(encoding="utf-8")) if (ROOT / "gaps.json").exists() else {}
+    missing_path = ROOT / "state" / "missing-since.json"
+    missing = json.loads(missing_path.read_text(encoding="utf-8")) if missing_path.exists() else {}
+
+    # Any failed or cut-off download stops the build here, before anything is written: yesterday's list stays
+    rank = parse_tranco(fetch(TRANCO))
+    sources = {cat: parse_hagezi(fetch(HAGEZI.format(cat)).decode("utf-8", "replace"), cat)
+               for cat in [*CATEGORIES, AI_COMPANION_NSFW]}
+
+    candidates: dict[str, dict] = {}
+    for cat, cut in CATEGORIES.items():
+        for dom in sources[cat]:
+            if not DOMAIN.match(dom):
+                continue
+            r = rank.get(dom)
+            if cut is not None and (r is None or r > cut):
+                continue
+            if INFRA.search(dom) or dom in never:
+                continue
+            candidates.setdefault(dom, {"category": cat, "rank": r})
+    for dom, r in ai_companion_candidates(rank, sources[AI_COMPANION_NSFW]).items():
+        if dom not in never:
+            candidates.setdefault(dom, {"category": AI_COMPANION, "rank": r})
+
+    # New = not published last time and not waiting for a human (a domain the AI never answered for is asked again)
+    new = [
+        {"domain": d, **m} for d, m in sorted(candidates.items())
+        if d not in previous and d not in always and not (d in pending and not pending[d].endswith(NOT_REVIEWED))
+    ]
+    review = gemini_review(new)
+    today = dt.date.today()
+    published, pending, never, missing = decide(
+        candidates, set(previous), prev_meta, pending, always, never, review, missing, rank, today)
+
     added = sorted(set(published) - set(previous))
     removed = sorted(set(previous) - set(published))
     head = (
-        f"# kid-web-gaps {today}: {len(published)} domains Chrome's explicit-site filter doesn't cover.\n"
+        f"# kid-web-gaps {today.isoformat()}: {len(published)} domains Chrome's explicit-site filter doesn't cover.\n"
         "# Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list\n"
         "# (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list.\n"
         "# License: GPL-3.0. Source and overrides: github.com/theSiegs/kid-web-gaps"
@@ -289,10 +394,12 @@ def main() -> int:
     (ROOT / "gaps.json").write_text(json.dumps(dict(sorted(published.items())), indent=1) + "\n", encoding="utf-8", newline="\n")
     write_list(ROOT / "overrides" / "never-block.txt", header_of(ROOT / "overrides" / "never-block.txt"), never)
     write_list(ROOT / "overrides" / "pending.txt", header_of(ROOT / "overrides" / "pending.txt"), pending)
+    missing_path.parent.mkdir(exist_ok=True)
+    missing_path.write_text(json.dumps(missing, indent=1, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
 
     summary = (
         f"{len(published)} published (+{len(added)} / -{len(removed)}), {len(pending)} pending review, "
-        f"{len(new)} new candidates, AI reviewed {len(review)}"
+        f"{len(missing)} kept while missing from the sources, {len(new)} new candidates, AI reviewed {len(review)}"
     )
     print(summary)
     if out := os.environ.get("GITHUB_STEP_SUMMARY"):

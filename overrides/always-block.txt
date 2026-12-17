@@ -1,7 +1,9 @@
-# Domains always pushed, whatever the sources say (hand-curated gaps: anonymous chat, unblocked-games portals...).
+# Domains always pushed, whatever the sources say (hand-curated gaps the source lists miss).
+# To unblock one, take its line out here; if a source list still has it, also add it to never-block.txt.
 # One per line; text after '#' is a note.
 pinterestpresents.com  # Pinterest's event/marketing site; the rest of Pinterest is in HaGeZi social
 pixelchat.ai  # AI character role-play chat, rated 18+
+discord.com  # chat / voice social network; HaGeZi social dropped it 2026-12 (discord.gg is still listed)
 archiveofourown.org  # fan-fiction archive with many Explicit-rated works, no age check
 4shared.com  # file host
 caesars.com  # casino + hotels
@@ -42,3 +44,12 @@ agnai.chat  # AI role-play chat front end
 risuai.xyz  # AI role-play chat front end
 pixai.art  # AI character images and chat
 characterai.io  # character.ai look-alike domain
+# Brand-named AI companion / character chat sites the name patterns can't find, added 2026-12-17
+emochi.com  # AI character role-play chat, uncensored
+rubii.ai  # AI character chat and role-play
+caveduck.io  # AI character chat
+chai.ml  # AI character chat (Chai app)
+secrets.ai  # AI girlfriend companion, NSFW
+nastia.ai  # AI companion, uncensored NSFW
+swipey.ai  # AI girlfriend companion
+yollo.ai  # AI role-play chat, AI girlfriend/boyfriend

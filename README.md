@@ -3,8 +3,8 @@
 A daily-updated list of websites a child can reach that **Chrome's own "Try to block explicit sites" filter
 doesn't cover**, sized for per-child browser block lists such as Google Family Link.
 
-Chrome's filter (SafeSites) targets sexually explicit content, and Chrome forces SafeSearch on Google. This list
-covers the gaps instead:
+Chrome's filter (SafeSites) targets sexually explicit content, and Chrome forces SafeSearch on Google only. This
+list covers the gaps instead:
 
 | Category | Source list | Selection |
 |---|---|---|
@@ -13,14 +13,20 @@ covers the gaps instead:
 | Filter workarounds: web proxies, VPNs | HaGeZi `doh-vpn-proxy-bypass` | Tranco top 10k |
 | Piracy, sideload app stores, modded APKs | HaGeZi `anti.piracy` | Tranco top 10k |
 | Gambling | HaGeZi `gambling.mini` | Tranco top 10k |
-| AI companion / character role-play chat (`ai_companion`) | Tranco domains whose name matches companion / role-play wording (no list exists) | Tranco top 500k, each one AI-reviewed |
+| AI companion / character role-play chat, AI "undress" image tools (`ai_companion`) | Tranco domains whose name matches companion / role-play wording, plus HaGeZi `nsfw` domains on `.ai` / `.chat` / `.bot` | Tranco top 500k, each one AI-reviewed |
 
-No maintained AI-companion block list exists, so that category is discovered by name: Tranco domains containing
-words such as *waifu*, *roleplay*, *ai girlfriend*, *companion*, *character ai*, or *chat* / *crush* / *spicy* on an
-`.ai` / `.chat` / `.fm` / `.bot` domain. The patterns over-match on purpose (about a hundred names per run) and the
-review below sorts companion services from false hits. General AI assistants (ChatGPT, Gemini, Claude, Copilot,
+No maintained AI-companion block list exists, so that category is discovered two ways: by name (Tranco domains
+containing words such as *waifu*, *roleplay*, *ai girlfriend*, *companion*, *character ai*, or *chat* / *crush* /
+*spicy* on an `.ai` / `.chat` / `.fm` / `.bot` domain), and from HaGeZi's adult-content (`nsfw`) list, which carries
+many brand-named companion services, limited to `.ai` / `.chat` / `.bot` domains. Both over-match on purpose (about
+two hundred names) and the review below sorts companion services from false hits; plain porn sites are left to
+Chrome's own filter. General AI assistants (ChatGPT, Gemini, Claude, Copilot,
 Perplexity, Meta AI, Grok) are excluded outright; well-known companion sites the patterns miss are in the AI section
 of `overrides/always-block.txt`.
+
+Not covered by any source: mainstream search engines other than Google (Bing, DuckDuckGo, Yahoo... can switch
+SafeSearch off), and messaging, streaming and dating sites that HaGeZi's `social` list leaves out. Add the ones you
+want to your own block list or to `always-block.txt` in a fork.
 
 Popularity cut-offs keep the list to the few hundred domains people actually visit; the full category lists
 (tens of thousands of domains) belong in DNS filtering, not in a browser block list.
@@ -29,7 +35,9 @@ Popularity cut-offs keep the list to the few hundred domains people actually vis
 
 - **Plain list:** `https://raw.githubusercontent.com/theSiegs/kid-web-gaps/main/gaps.txt` (one domain per line,
   `#` comments). `gaps.json` has the category, Tranco rank and the reason for each domain.
-- Each domain is meant to cover its subdomains (a Family Link domain entry `*.example.com`).
+- Each domain is meant to cover its subdomains: add it as a domain entry (`*.example.com`), not as a single page.
+- The list stays well below its safety cap of 2,000 domains; Google doesn't publish a size limit for Family Link's
+  blocked-sites list.
 - Home Assistant users: the Google Family Link integration ([HAFamilyLink](https://github.com/noiwid/HAFamilyLink))
   is getting website-list support; a sync service can keep a child's blocked sites in step with this file.
 
@@ -38,12 +46,18 @@ Popularity cut-offs keep the list to the few hundred domains people actually vis
 1. Download the five HaGeZi category lists and the Tranco top-1M ranking.
 2. Keep all of `nosafesearch` and the top-10k slice of the others; add the AI companion name matches from the
    Tranco top 500k (minus the general AI assistants).
-3. Drop non-navigable infrastructure (DNS resolvers, CDNs, API hosts) and everything in
+3. Drop non-navigable infrastructure (a name check for DNS resolvers, CDNs, API hosts) and everything in
    `overrides/never-block.txt`; add everything in `overrides/always-block.txt`.
+   A published domain that falls out of the sources (dropped upstream, or slipped below a rank cut-off) stays for
+   14 days before it is removed (`state/missing-since.json`), so the list doesn't flap.
+   A failed or cut-off download (fewer entries than a HaGeZi file's own header, a short Tranco file) stops the run;
+   yesterday's list stays.
 4. Domains that are **new** since the last build are reviewed by an AI model (Google Gemini, free tier) when the
    repository has a `GEMINI_API_KEY` secret: *keep* is published, *drop* is recorded in `never-block.txt` with the
-   reason, *unsure* goes to `overrides/pending.txt`. Without a key, new domains wait in `pending.txt`. **Nothing
-   new is published unreviewed.** AI companion candidates get their own question: is this an AI companion, AI
+   reason, *unsure* goes to `overrides/pending.txt`. Without a key, or when the model doesn't answer, new domains
+   wait in `pending.txt` and are asked again on the next run. **Nothing new from the sources is published
+   unreviewed**; the review sees only the domain name, category and rank, so it is a judgement call, and its
+   *drop* decisions stay until a human removes them from `never-block.txt`. AI companion candidates get their own question: is this an AI companion, AI
    girlfriend/boyfriend or AI character / role-play chat service a child could use, or something else (a general
    assistant, a developer tool, a business that just has "ai" or "character" in its name)?
 5. Commit `gaps.txt` / `gaps.json`; an open issue "Domains waiting for review" lists `pending.txt`.
@@ -51,7 +65,8 @@ Popularity cut-offs keep the list to the few hundred domains people actually vis
 ### Deciding pending domains
 
 Move each line of `overrides/pending.txt` to `always-block.txt` (block it) or `never-block.txt` (don't). The next
-run (it also runs on every push to `overrides/`) applies it.
+run (it also runs on every push to `overrides/`) applies it. Override lines must be bare domains (`example.com`);
+anything else is skipped with a warning on the run page.
 
 ### Optional AI review setup
 
@@ -65,6 +80,7 @@ Only public domain names are sent to the model.
 
 ```
 python scripts/build.py
+python -m unittest discover -s tests
 ```
 
 Standard library only (Python 3.10+). Set `GEMINI_API_KEY` to include the AI review.
