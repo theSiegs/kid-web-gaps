@@ -54,3 +54,6 @@ nastia.ai  # AI companion, uncensored NSFW
 swipey.ai  # AI girlfriend companion
 yollo.ai  # AI role-play chat, AI girlfriend/boyfriend
 tipsy.chat  # AI character role-play chat (AI review took it for a real-people chat)
+# AI review verdicts corrected by hand, added 2026-12-17
+supersport.hr  # sports betting (AI review took it for a news portal)
+bluemoonroleplaying.com  # role-play forum with adult role-play, no age check (AI review dropped it as human role-play)

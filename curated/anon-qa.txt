@@ -1,0 +1,10 @@
+# Anonymous question / message sites popular with teens (anonymous messages are a known bullying channel).
+# One per line; text after '#' is a note. Taking a line out unblocks it at the next build.
+ngl.link  # NGL
+tellonym.me  # Tellonym
+ask.fm  # ASKfm
+qooh.me
+peing.net  # Peing (question box)
+marshmallow-qa.com  # Marshmallow (anonymous question box)
+whisper.sh  # Whisper (anonymous confessions)
+lmk.chat  # LMK (anonymous chat / make friends)

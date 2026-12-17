@@ -4,7 +4,8 @@ Sources: HaGeZi DNS blocklists (category lists, GPL-3.0) cut to what people actu
 top-1M ranking, plus AI companion / character role-play chat sites found by name in the Tranco ranking (no
 maintained list of those exists; every name hit goes through the review below). Then:
   - drop non-navigable infrastructure (DNS resolvers, CDNs, API hosts) and anything in overrides/never-block.txt
-  - add overrides/always-block.txt
+  - add overrides/always-block.txt and the hand-curated categories in curated/*.txt (search engines, dating,
+    anonymous Q&A, stranger chat: no maintained source list covers these); each file name is its category
   - a published domain that leaves the sources stays for GRACE_DAYS first (state/missing-since.json), so an
     upstream hiccup or a site hovering at a rank cut-off doesn't switch blocking on and off
   - domains that are new since the last build go through an optional AI review (Gemini, if GEMINI_API_KEY is
@@ -74,6 +75,8 @@ AI_ASSISTANTS = {
     "chatgpt.com", "openai.com", "gemini.google.com", "claude.ai", "anthropic.com", "copilot.microsoft.com",
     "perplexity.ai", "meta.ai", "grok.com", "x.ai",
 }
+# Hand-curated categories that no maintained source covers: curated/<category>.txt, published as they stand
+CURATED_DIR = ROOT / "curated"
 MAX_DOMAINS = 2_000  # safety cap; Family Link list limits are unknown
 GRACE_DAYS = 14  # a published domain missing from the sources stays this long before it is removed
 NOT_REVIEWED = "not reviewed yet"  # pending note of a domain the AI never answered for: asked again next run
@@ -293,17 +296,29 @@ def read_overrides(path: Path) -> dict[str, str]:
     return out
 
 
+def read_curated(folder: Path) -> dict[str, dict]:
+    """domain -> {category, reason} from curated/<category>.txt; a domain in two files keeps the first."""
+    out: dict[str, dict] = {}
+    for path in sorted(folder.glob("*.txt")) if folder.exists() else []:
+        for dom, note in read_overrides(path).items():
+            out.setdefault(dom, {"category": path.stem, "reason": note})
+    return out
+
+
 def decide(
     candidates: dict[str, dict], previous: set[str], prev_meta: dict[str, dict], pending: dict[str, str],
     always: dict[str, str], never: dict[str, str], review: dict[str, dict], missing: dict[str, str],
-    rank: dict[str, int], today: dt.date,
+    rank: dict[str, int], today: dt.date, curated: dict[str, dict] | None = None,
 ) -> tuple[dict[str, dict], dict[str, str], dict[str, str], dict[str, str]]:
-    """The publish decision. Returns (published, pending, never, missing) without touching the inputs."""
+    """The publish decision. Returns (published, pending, never, missing) without touching the inputs.
+    always (always-block.txt) and curated (curated/*.txt) are human decisions: published as they stand."""
     pending, never = dict(pending), dict(never)
+    human = {d: {"category": c["category"], "reason": c["reason"]} for d, c in (curated or {}).items()}
+    human.update({d: {"category": "always-block", "reason": n} for d, n in always.items()})
     published: dict[str, dict] = {}
     for dom, meta in candidates.items():
         # A domain a human already decided on (always-block) is published below, never sent back for review
-        if dom in always or (dom in pending and not pending[dom].endswith(NOT_REVIEWED)):
+        if dom in human or (dom in pending and not pending[dom].endswith(NOT_REVIEWED)):
             continue
         if dom in previous:
             published[dom] = {**meta, "reason": prev_meta.get(dom, {}).get("reason", "")}
@@ -320,25 +335,25 @@ def decide(
             pending[dom] = f"AI unsure: {verdict['reason']}"
     # Published last time but gone from the sources: keep it GRACE_DAYS, so a source outage or a domain
     # hovering at a rank cut-off doesn't flip blocking on and off. A human decision (never-block, or taking a
-    # line out of always-block) still applies at once.
+    # line out of always-block or a curated list) still applies at once.
     new_missing: dict[str, str] = {}
     for dom in sorted(previous - set(candidates)):
         meta = prev_meta.get(dom, {})
-        if dom in never or dom in always or meta.get("category") in (None, "always-block"):
+        if dom in never or dom in human or meta.get("category") not in (*CATEGORIES, AI_COMPANION):
             continue
         since = missing.get(dom, today.isoformat())
         if (today - dt.date.fromisoformat(since)).days < GRACE_DAYS:
             new_missing[dom] = since
             published[dom] = {**meta, "rank": rank.get(dom)}
-    for dom, note in always.items():
-        published[dom] = {"category": "always-block", "rank": rank.get(dom), "reason": note}
+    for dom, meta in human.items():
+        published[dom] = {**meta, "rank": rank.get(dom)}
     # A pending domain that no longer appears in any source is dropped from pending
     # ... and so is one a human has since moved to always-block or never-block
-    pending = {d: n for d, n in pending.items() if d in candidates and d not in always and d not in never}
+    pending = {d: n for d, n in pending.items() if d in candidates and d not in human and d not in never}
 
     if len(published) > MAX_DOMAINS:
         warn(f"{len(published)} domains exceed MAX_DOMAINS={MAX_DOMAINS}; the lowest-ranked are left out")
-        keep = sorted(published, key=lambda d: (published[d]["category"] != "always-block", published[d]["rank"] or 10**9))
+        keep = sorted(published, key=lambda d: (d not in human, published[d]["rank"] or 10**9))
         published = {d: published[d] for d in keep[:MAX_DOMAINS]}
     return published, pending, never, new_missing
 
@@ -346,6 +361,7 @@ def decide(
 def main() -> int:
     never = read_list(ROOT / "overrides" / "never-block.txt")
     always = read_overrides(ROOT / "overrides" / "always-block.txt")
+    curated = read_curated(CURATED_DIR)
     pending = read_list(ROOT / "overrides" / "pending.txt")
     previous = read_list(ROOT / "gaps.txt")
     prev_meta = json.loads((ROOT / "gaps.json").read_text(encoding="utf-8")) if (ROOT / "gaps.json").exists() else {}
@@ -375,19 +391,20 @@ def main() -> int:
     # New = not published last time and not waiting for a human (a domain the AI never answered for is asked again)
     new = [
         {"domain": d, **m} for d, m in sorted(candidates.items())
-        if d not in previous and d not in always and not (d in pending and not pending[d].endswith(NOT_REVIEWED))
+        if d not in previous and d not in always and d not in curated and not (d in pending and not pending[d].endswith(NOT_REVIEWED))
     ]
     review = gemini_review(new)
     today = dt.date.today()
     published, pending, never, missing = decide(
-        candidates, set(previous), prev_meta, pending, always, never, review, missing, rank, today)
+        candidates, set(previous), prev_meta, pending, always, never, review, missing, rank, today, curated)
 
     added = sorted(set(published) - set(previous))
     removed = sorted(set(previous) - set(published))
     head = (
         f"# kid-web-gaps {today.isoformat()}: {len(published)} domains Chrome's explicit-site filter doesn't cover.\n"
         "# Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list\n"
-        "# (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list.\n"
+        "# (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list and\n"
+        "# hand-curated search engines, dating, anonymous Q&A and stranger-chat sites.\n"
         "# License: GPL-3.0. Source and overrides: github.com/theSiegs/kid-web-gaps"
     )
     (ROOT / "gaps.txt").write_text(head + "\n" + "\n".join(sorted(published)) + "\n", encoding="utf-8", newline="\n")

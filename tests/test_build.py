@@ -19,9 +19,9 @@ TODAY = dt.date(2026, 12, 17)
 
 
 def decide(candidates=None, previous=(), prev_meta=None, pending=None, always=None, never=None, review=None,
-           missing=None, rank=None, today=TODAY):
+           missing=None, rank=None, today=TODAY, curated=None):
     return build.decide(candidates or {}, set(previous), prev_meta or {}, pending or {}, always or {},
-                        never or {}, review or {}, missing or {}, rank or {}, today)
+                        never or {}, review or {}, missing or {}, rank or {}, today, curated)
 
 
 class Decide(unittest.TestCase):
@@ -61,6 +61,18 @@ class Decide(unittest.TestCase):
         self.assertEqual(pub["a.com"], {"category": "always-block", "rank": 3, "reason": "note"})
         self.assertEqual(pend, {})
 
+    def test_curated_published_with_its_category(self):
+        cands = {"s.com": {"category": "social", "rank": 5}, "new.com": {"category": "social", "rank": 6}}
+        curated = {"s.com": {"category": "stranger-chat", "reason": "r"}, "b.com": {"category": "search-engines", "reason": ""}}
+        pub, pend, *_ = decide(cands, curated=curated, never={"b.com": "old AI drop"}, rank={"s.com": 5})
+        self.assertEqual(pub["s.com"], {"category": "stranger-chat", "rank": 5, "reason": "r"})
+        self.assertEqual(pub["b.com"]["category"], "search-engines")  # a human list wins over never-block
+        self.assertEqual(pend, {"new.com": "new in social, not reviewed yet"})  # curated ones skip the review
+
+    def test_always_beats_curated(self):
+        pub, *_ = decide(always={"x.com": "n"}, curated={"x.com": {"category": "dating", "reason": ""}})
+        self.assertEqual(pub["x.com"]["category"], "always-block")
+
     def test_pending_gone_from_sources_is_dropped(self):
         _, pend, *_ = decide({}, pending={"gone.com": "AI unsure: hm"})
         self.assertEqual(pend, {})
@@ -91,8 +103,9 @@ class Decide(unittest.TestCase):
 
     def test_human_decisions_skip_grace(self):
         prev_meta = {"n.com": {"category": "social", "rank": 1, "reason": ""},
-                     "a.com": {"category": "always-block", "rank": None, "reason": ""}}
-        pub, _, _, missing = decide({}, previous={"n.com", "a.com"}, prev_meta=prev_meta, never={"n.com": "no"})
+                     "a.com": {"category": "always-block", "rank": None, "reason": ""},
+                     "d.com": {"category": "dating", "rank": None, "reason": ""}}
+        pub, _, _, missing = decide({}, previous={"n.com", "a.com", "d.com"}, prev_meta=prev_meta, never={"n.com": "no"})
         self.assertEqual(pub, {})
         self.assertEqual(missing, {})
 
@@ -179,6 +192,22 @@ class Files(unittest.TestCase):
             self.assertEqual(build.read_overrides(p), {"b.com": "note # with hash", "c.org": ""})
             build.write_list(p, build.header_of(p), {"c.org": "", "a.net": "n"})
             self.assertEqual(p.read_text(encoding="utf-8"), "# head\na.net  # n\nc.org\n")
+
+    def test_curated_folder(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "dating.txt").write_text("# head\nA.com  # n\nnot a domain\n", encoding="utf-8")
+            (Path(tmp) / "search-engines.txt").write_text("a.com\nb.com\n", encoding="utf-8")
+            self.assertEqual(build.read_curated(Path(tmp)), {"a.com": {"category": "dating", "reason": "n"},
+                                                             "b.com": {"category": "search-engines", "reason": ""}})
+        self.assertEqual(build.read_curated(Path(tmp) / "gone"), {})
+
+    def test_repo_curated_lists_are_clean(self):
+        cur = build.read_curated(build.CURATED_DIR)
+        self.assertEqual({c["category"] for c in cur.values()}, {"search-engines", "dating", "anon-qa", "stranger-chat"})
+        never = build.read_list(build.ROOT / "overrides" / "never-block.txt")
+        always = build.read_list(build.ROOT / "overrides" / "always-block.txt")
+        self.assertEqual(set(cur) & set(never), set())
+        self.assertEqual(set(cur) & set(always), set())
 
     def test_parse_review(self):
         text = json.dumps([{"domain": "A.com", "decision": "keep", "reason": "r"},

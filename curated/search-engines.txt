@@ -1,0 +1,25 @@
+# Mainstream search engines other than Google: in a browser a child can switch their SafeSearch off, and Chrome
+# forces SafeSearch on Google only. Search hosts only where a company runs other services on its main domain
+# (search.yahoo.com, search.aol.com, search.brave.com). Yandex runs search at the root of its domains, so those
+# are listed whole. Engines that can never show explicit results (e.g. Swisscows, kids' engines) are left out.
+# One per line; text after '#' is a note. Taking a line out unblocks it at the next build.
+bing.com  # Microsoft Bing
+duckduckgo.com  # DuckDuckGo
+duck.com  # DuckDuckGo short domain
+search.yahoo.com  # Yahoo search (regional subdomains included; the rest of Yahoo stays open)
+search.aol.com  # AOL search (rest of AOL stays open)
+search.brave.com  # Brave Search (brave.com, the browser site, stays open)
+yandex.com  # Yandex: search sits at the root, so its mail / maps go with it
+yandex.ru  # Yandex: search sits at the root, so its mail / maps go with it
+ya.ru  # Yandex search home
+ecosia.org  # Ecosia
+startpage.com  # Startpage
+qwant.com  # Qwant (Qwant Junior, a separate domain, stays open)
+mojeek.com  # Mojeek
+ask.com  # Ask.com
+dogpile.com  # Dogpile metasearch
+webcrawler.com  # WebCrawler metasearch
+info.com  # Info.com metasearch
+yep.com  # Yep
+metager.org  # MetaGer metasearch
+petalsearch.com  # Petal Search (Huawei)

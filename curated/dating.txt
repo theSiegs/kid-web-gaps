@@ -1,0 +1,35 @@
+# Dating and hook-up sites and apps (adults only by their own terms, weak or no age check).
+# One per line; text after '#' is a note. Taking a line out unblocks it at the next build.
+tinder.com
+bumble.com
+hinge.co
+match.com
+okcupid.com
+pof.com  # Plenty of Fish
+plentyoffish.com  # Plenty of Fish
+badoo.com
+grindr.com
+hily.com
+coffeemeetsbagel.com
+eharmony.com
+zoosk.com
+meetme.com  # meet new people / dating
+tagged.com  # meet new people / dating
+skout.com  # meet new people / dating
+taimi.com
+boo.world
+ourtime.com
+happn.com
+feeld.co
+weareher.com  # HER
+lovoo.com
+elitesingles.com
+mingle2.com
+fdating.com
+waplog.com
+seeking.com
+hornet.com
+doublelist.com  # personals
+sniffies.com  # hook-up map
+ashleymadison.com
+adultfriendfinder.com

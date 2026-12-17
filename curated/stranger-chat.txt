@@ -1,0 +1,41 @@
+# Chat with random strangers: Omegle-style random video / text chat, open chat rooms, "meet new friends" apps.
+# One per line; text after '#' is a note. Taking a line out unblocks it at the next build.
+omegle.com  # closed 2023, the name still draws visitors to clones
+omegleweb.com
+uhmegle.com
+umingle.com
+ome.tv
+ometv.chat
+chatroulette.com
+roulette.chat
+coomeet.chat
+chatrandom.com
+emeraldchat.com
+camsurf.com
+shagle.com
+monkey.app  # Monkey (random video chat)
+monkey.cool  # Monkey
+thundr.com
+chitchat.gg
+joingy.com
+chatspin.com
+camloo.com
+bazoocam.org
+strangercam.com
+minichat.com
+dirtyroulette.com
+azarlive.com  # Azar (random video chat)
+holla.world  # HOLLA (random video chat)
+chatous.com
+talkwithstranger.com
+tinychat.com  # open video chat rooms
+chat-avenue.com  # open chat rooms
+321chat.com  # open chat rooms
+chatiw.com  # open chat rooms
+y99.in  # open chat rooms
+teen-chat.org  # open chat rooms for teens
+chatib.chat  # open chat rooms
+girls.chat  # chat with strangers
+meetchat.chat  # chat with strangers
+yubo.live  # Yubo (live-stream with strangers)
+wizz.chat  # Wizz (swipe to chat with strangers)

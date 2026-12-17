@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["overrides/**", "scripts/**", "tests/**"]
+    paths: ["overrides/**", "curated/**", "scripts/**", "tests/**"]
 
 env:
   GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

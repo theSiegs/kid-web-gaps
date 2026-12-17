@@ -28,7 +28,6 @@ azureserv.com  # infrastructure / CDN / random host (not a site)
 baichat.app  # AI: General AI assistant.
 basedlabs.ai  # AI: General AI image generation tool.
 basicroleplaying.org  # AI: It is a tabletop role-playing game forum and resource site.
-bluemoonroleplaying.com  # AI: Human text-based roleplaying community.
 brazzers.ai  # AI: Plain adult entertainment site.
 buceta.ai  # AI: Plain pornographic site.
 buffermotivatorsuffice.com  # AI: Likely a parked domain, ad tracker, or junk infrastructure.
@@ -47,7 +46,6 @@ chatbotapp.ai  # AI: General AI assistant app.
 chatbox.ai  # AI: General AI desktop client.
 chatday.ai  # AI: General conversational AI assistant.
 chatgbot.ai  # AI: General AI assistant clone.
-chatib.chat  # AI: Real human chat rooms.
 chatix.chat  # AI: General chat widget builder.
 chatlayer.ai  # AI: Customer service bot builder.
 chatling.ai  # AI: Customer support chatbot builder.
@@ -64,7 +62,6 @@ chatx.ai  # AI: General AI chat utility.
 chatxpr.ai  # AI: General AI assistant.
 cloudflare-dns.com  # DNS resolver / DoH endpoint (not a site)
 cloudflare-gateway.com  # DNS resolver / DoH endpoint (not a site)
-coomeet.chat  # AI: Random video chat with real people.
 dang.ai  # AI: AI tool directory and aggregator.
 decodo.com  # enterprise/school VPN or dev tool, not a kid workaround
 discord.media  # CDN / API / tracking host of a social network (not navigated)
@@ -93,7 +90,6 @@ flashscore.fr  # false positive: legitimate site
 freestrip.chat  # AI: Adult cam or adult chat site.
 freewebs.com  # false positive: legitimate site
 friendli.ai  # AI: AI infrastructure and developer platform.
-girls.chat  # AI: Real human chat platform.
 gpcloudservice.com  # enterprise/school VPN or dev tool, not a kid workaround
 gpt-chatbot.ru  # AI: General GPT assistant.
 habr.com  # not social media for a kid filter (tech blog / email portal / jobs) - decide
@@ -126,7 +122,6 @@ lootandwaifus.com  # AI: Gaming blog or community site.
 lunarcrush.ai  # AI: Social intelligence platform for crypto, not an AI companion.
 mail.ru  # not social media for a kid filter (tech blog / email portal / jobs) - decide
 maisexo.com  # AI: Adult content site, not AI.
-meetchat.chat  # AI: Real human chat platform.
 missav.ai  # AI: Plain adult video site.
 modif.ai  # AI: Image editing or developer tool.
 mundodeportivo.com  # false positive: legitimate site
@@ -140,7 +135,6 @@ ngrok.com  # enterprise/school VPN or dev tool, not a kid workaround
 ngrok.io  # enterprise/school VPN or dev tool, not a kid workaround
 njtzzrvg0lwj3bsn.info  # AI: Random alphanumeric infrastructure hostname not navigable.
 okcdn.ru  # CDN / API / tracking host of a social network (not navigated)
-ometv.chat  # AI: Random video chat with real people.
 omnichat.ai  # AI: Business omnichannel customer support.
 onlyfap.ai  # AI: Plain adult content site.
 onlymonster.ai  # AI: Adult content site.
@@ -175,7 +169,6 @@ roleplayerguild.com  # AI: Human roleplaying forum.
 roleplaygateway.com  # AI: Human roleplaying forum.
 roleplayrepublic.com  # AI: Human roleplay directory and community.
 roleplayrp.com  # AI: Human roleplay community.
-roulette.chat  # AI: Random chat with real people.
 sc-cdn.net  # CDN / API / tracking host of a social network (not navigated)
 sc-gw.com  # CDN / API / tracking host of a social network (not navigated)
 sc-static.net  # CDN / API / tracking host of a social network (not navigated)
@@ -198,7 +191,6 @@ stripchats.chat  # AI: Adult webcam or real-people chat site, not AI companion.
 strp.chat  # AI: Adult cam site.
 su89-cdn.net  # infrastructure / CDN / random host (not a site)
 sugarlab.ai  # AI: AI image or lab tool.
-supersport.hr  # AI: Legitimate Croatian sports betting and news portal.
 t.co  # link shortener used everywhere (blocking breaks shared links)
 tailscale.com  # enterprise/school VPN or dev tool, not a kid workaround
 thotsauce.ai  # AI: Adult content site.

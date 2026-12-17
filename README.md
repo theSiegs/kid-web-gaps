@@ -14,6 +14,11 @@ list covers the gaps instead:
 | Piracy, sideload app stores, modded APKs | HaGeZi `anti.piracy` | Tranco top 10k |
 | Gambling | HaGeZi `gambling.mini` | Tranco top 10k |
 | AI companion / character role-play chat, AI "undress" image tools (`ai_companion`) | Tranco domains whose name matches companion / role-play wording, plus HaGeZi `nsfw` domains on `.ai` / `.chat` / `.bot` | Tranco top 500k, each one AI-reviewed |
+| Mainstream search engines other than Google (`search-engines`) | hand-curated: `curated/search-engines.txt` | all |
+| Dating and hook-up sites (`dating`) | hand-curated: `curated/dating.txt` | all |
+| Anonymous Q&A / anonymous messages (`anon-qa`) | hand-curated: `curated/anon-qa.txt` | all |
+| Stranger chat: random video / text chat, open chat rooms (`stranger-chat`) | hand-curated: `curated/stranger-chat.txt` | all |
+| Hand-picked gaps the sources miss (`always-block`) | `overrides/always-block.txt` | all |
 
 No maintained AI-companion block list exists, so that category is discovered two ways: by name (Tranco domains
 containing words such as *waifu*, *roleplay*, *ai girlfriend*, *companion*, *character ai*, or *chat* / *crush* /
@@ -24,9 +29,16 @@ Chrome's own filter. General AI assistants (ChatGPT, Gemini, Claude, Copilot,
 Perplexity, Meta AI, Grok) are excluded outright; well-known companion sites the patterns miss are in the AI section
 of `overrides/always-block.txt`.
 
-Not covered by any source: mainstream search engines other than Google (Bing, DuckDuckGo, Yahoo... can switch
-SafeSearch off), and messaging, streaming and dating sites that HaGeZi's `social` list leaves out. Add the ones you
-want to your own block list or to `always-block.txt` in a fork.
+No maintained list covers mainstream search engines, dating, anonymous Q&A or stranger chat, so those four come
+from short hand-curated lists in `curated/` (one file per category, the file name is the category in `gaps.json`).
+Chrome forces SafeSearch on Google only, so Bing, DuckDuckGo, Yahoo search, Yandex, Brave Search, Ecosia and the
+like are blocked: a child can switch their SafeSearch off. Where a company runs other services on the same domain
+only the search host is listed (`search.yahoo.com`, `search.aol.com`, `search.brave.com`); Yandex serves search
+from the root of its domains, so `yandex.com` / `yandex.ru` are listed whole. The curated lists hold the well-known
+names, not every small clone; send additions as a pull request.
+
+Still not covered: messaging and streaming sites that HaGeZi's `social` list leaves out (Telegram web, Twitch,
+Kick, Wattpad...). Add the ones you want to your own block list or to `always-block.txt` in a fork.
 
 Popularity cut-offs keep the list to the few hundred domains people actually visit; the full category lists
 (tens of thousands of domains) belong in DNS filtering, not in a browser block list.
@@ -43,11 +55,12 @@ Popularity cut-offs keep the list to the few hundred domains people actually vis
 
 ## How it's built (daily, GitHub Actions)
 
-1. Download the five HaGeZi category lists and the Tranco top-1M ranking.
+1. Download the HaGeZi category lists (the five above plus `nsfw`) and the Tranco top-1M ranking.
 2. Keep all of `nosafesearch` and the top-10k slice of the others; add the AI companion name matches from the
    Tranco top 500k (minus the general AI assistants).
 3. Drop non-navigable infrastructure (a name check for DNS resolvers, CDNs, API hosts) and everything in
-   `overrides/never-block.txt`; add everything in `overrides/always-block.txt`.
+   `overrides/never-block.txt`; add everything in `overrides/always-block.txt` and `curated/*.txt` (human
+   decisions: published as they stand, no AI review, and a removed line is unblocked at the next build).
    A published domain that falls out of the sources (dropped upstream, or slipped below a rank cut-off) stays for
    14 days before it is removed (`state/missing-since.json`), so the list doesn't flap.
    A failed or cut-off download (fewer entries than a HaGeZi file's own header, a short Tranco file) stops the run;
@@ -65,7 +78,7 @@ Popularity cut-offs keep the list to the few hundred domains people actually vis
 ### Deciding pending domains
 
 Move each line of `overrides/pending.txt` to `always-block.txt` (block it) or `never-block.txt` (don't). The next
-run (it also runs on every push to `overrides/`) applies it. Override lines must be bare domains (`example.com`);
+run (it also runs on every push to `overrides/` or `curated/`) applies it. Override lines must be bare domains (`example.com`);
 anything else is skipped with a warning on the run page.
 
 ### Optional AI review setup
