@@ -11,5 +11,4 @@ filmyfly.gift  # new in anti.piracy, not reviewed yet
 filmyfly.haus  # new in anti.piracy, not reviewed yet
 greentrafsa.com  # new in gambling.mini, not reviewed yet
 mywaifulist.moe  # new in ai_companion, not reviewed yet
-playinmatch88.com  # new in gambling.mini, not reviewed yet
 waifu.cz  # new in ai_companion, not reviewed yet
