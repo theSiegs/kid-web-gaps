@@ -1,9 +1,11 @@
 # Domains never pushed, even if a source list has them. One per line; text after '#' is a note.
 365scores.com  # false positive: legitimate site
 a-ads.com  # ad network / tracker (not a site)
+a2e.ai  # AI: General AI or business tool, not an AI companion.
 activatechat.ai  # AI: Business customer support chatbot builder.
 adguard-dns.com  # DNS resolver / DoH endpoint (not a site)
 ads-twitter.com  # CDN / API / tracking host of a social network (not navigated)
+ai-porn.ai  # AI: Plain porn site covered by browser explicit filter.
 aichat4search.com  # AI: General search and chat assistant tool.
 aichatapp.ai  # AI: General AI assistant and productivity app.
 aichatik.online  # AI: General chatbot assistant platform.
@@ -19,17 +21,23 @@ amemv.com  # CDN / API / tracking host of a social network (not navigated)
 aniroleplay.com  # AI: Human anime roleplay forum or community.
 ask-chat.ai  # AI: General purpose AI assistant.
 askaichat.app  # AI: General purpose AI assistant app.
+atlascloud.ai  # AI: Infrastructure or general AI tool.
 attheraces.com  # false positive: legitimate site
 autochat.ai  # AI: Business automation chatbot platform.
 azureserv.com  # infrastructure / CDN / random host (not a site)
 baichat.app  # AI: General AI assistant.
+basedlabs.ai  # AI: General AI image generation tool.
 basicroleplaying.org  # AI: It is a tabletop role-playing game forum and resource site.
 bluemoonroleplaying.com  # AI: Human text-based roleplaying community.
+brazzers.ai  # AI: Plain adult entertainment site.
+buceta.ai  # AI: Plain pornographic site.
 buffermotivatorsuffice.com  # AI: Likely a parked domain, ad tracker, or junk infrastructure.
 byteimg.com  # CDN / API / tracking host of a social network (not navigated)
 byteoversea.com  # CDN / API / tracking host of a social network (not navigated)
 c6gj-static.net  # infrastructure / CDN / random host (not a site)
 caichat.ai  # AI: General or business chatbot tool.
+camsoda.ai  # AI: Adult webcam service with real people.
+candynetwork.ai  # AI: Adult entertainment network.
 cdninstagram.com  # CDN / API / tracking host of a social network (not navigated)
 characterai.dev  # AI: Developer API and resource site.
 chat-box.ai  # AI: General AI chatbot assistant.
@@ -43,9 +51,11 @@ chatib.chat  # AI: Real human chat rooms.
 chatix.chat  # AI: General chat widget builder.
 chatlayer.ai  # AI: Customer service bot builder.
 chatling.ai  # AI: Customer support chatbot builder.
+chatmodel.ai  # AI: Developer tool or chatbot builder.
 chaton.ai  # AI: General AI assistant app.
 chatsimple.ai  # AI: Business website chatbot tool.
 chatslide.ai  # AI: It is a presentation tool, not an AI companion.
+chatspot.ai  # AI: General AI assistant tool.
 chatsupport.chat  # AI: Customer support tool.
 chatterfy.ai  # AI: Business chatbot solution.
 chatvusyon.ai  # AI: General AI tool.
@@ -54,6 +64,8 @@ chatx.ai  # AI: General AI chat utility.
 chatxpr.ai  # AI: General AI assistant.
 cloudflare-dns.com  # DNS resolver / DoH endpoint (not a site)
 cloudflare-gateway.com  # DNS resolver / DoH endpoint (not a site)
+coomeet.chat  # AI: Random video chat with real people.
+dang.ai  # AI: AI tool directory and aggregator.
 decodo.com  # enterprise/school VPN or dev tool, not a kid workaround
 discord.media  # CDN / API / tracking host of a social network (not navigated)
 discordapp.net  # CDN / API / tracking host of a social network (not navigated)
@@ -70,6 +82,7 @@ expressapisv2.net  # infrastructure / CDN / random host (not a site)
 ezchatbot.ai  # AI: Business support chatbot.
 facebook-hardware.com  # CDN / API / tracking host of a social network (not navigated)
 facebook.net  # CDN / API / tracking host of a social network (not navigated)
+facy.ai  # AI: Face swap or image tool.
 fandango.com  # false positive: legitimate site
 fastaichat.ru  # AI: General AI chat service.
 fbcdn.net  # CDN / API / tracking host of a social network (not navigated)
@@ -77,6 +90,7 @@ fbsbx.com  # CDN / API / tracking host of a social network (not navigated)
 ffxiv-roleplayers.com  # AI: Video game human roleplay community.
 flashscore.com.br  # false positive: legitimate site
 flashscore.fr  # false positive: legitimate site
+freestrip.chat  # AI: Adult cam or adult chat site.
 freewebs.com  # false positive: legitimate site
 friendli.ai  # AI: AI infrastructure and developer platform.
 girls.chat  # AI: Real human chat platform.
@@ -85,6 +99,7 @@ gpt-chatbot.ru  # AI: General GPT assistant.
 habr.com  # not social media for a kid filter (tech blog / email portal / jobs) - decide
 histats.com  # AI: Tracking and analytics infrastructure hostname, not a navigable site.
 honeygain.com  # bandwidth-sharing app backend
+huangguodrama.ai  # AI: Foreign entertainment site.
 icpsuawn1zy5amys.com  # AI: Infrastructure hostname, not a navigable site.
 imgsmail.ru  # CDN / API / tracking host of a social network (not navigated)
 internetwarriors.net  # false positive: legitimate site
@@ -102,6 +117,7 @@ limechat.ai  # AI: E-commerce customer service platform.
 line-apps.com  # CDN / API / tracking host of a social network (not navigated)
 line-scdn.net  # CDN / API / tracking host of a social network (not navigated)
 line.biz  # AI: Mainstream business portal for Line.
+linke.ai  # AI: Business or infrastructure tool.
 linkedin.com  # not social media for a kid filter (tech blog / email portal / jobs) - decide
 livechatai.com  # AI: Business website live chat bot.
 lnkd.in  # not social media for a kid filter (tech blog / email portal / jobs) - decide
@@ -111,15 +127,23 @@ lunarcrush.ai  # AI: Social intelligence platform for crypto, not an AI companio
 mail.ru  # not social media for a kid filter (tech blog / email portal / jobs) - decide
 maisexo.com  # AI: Adult content site, not AI.
 meetchat.chat  # AI: Real human chat platform.
+missav.ai  # AI: Plain adult video site.
+modif.ai  # AI: Image editing or developer tool.
 mundodeportivo.com  # false positive: legitimate site
+mybabes.ai  # AI: Adult site with real people.
 mycdn.me  # CDN / API / tracking host of a social network (not navigated)
+myimg.ai  # AI: General AI image generation tool.
+mywaifulist.moe  # AI: Anime character database, not a chat app.
 nemesus-roleplay.net  # AI: Game server and human roleplay.
 netbird.io  # AI: Infrastructure tool used for virtual private networking.
 ngrok.com  # enterprise/school VPN or dev tool, not a kid workaround
 ngrok.io  # enterprise/school VPN or dev tool, not a kid workaround
 njtzzrvg0lwj3bsn.info  # AI: Random alphanumeric infrastructure hostname not navigable.
 okcdn.ru  # CDN / API / tracking host of a social network (not navigated)
+ometv.chat  # AI: Random video chat with real people.
 omnichat.ai  # AI: Business omnichannel customer support.
+onlyfap.ai  # AI: Plain adult content site.
+onlymonster.ai  # AI: Adult content site.
 opendns.com  # DNS resolver / DoH endpoint (not a site)
 overchat.ai  # AI: General AI chat tool.
 oxylabs.io  # enterprise/school VPN or dev tool, not a kid workaround
@@ -128,9 +152,15 @@ pango-cloud.com  # infrastructure / CDN / random host (not a site)
 phimsexai.site  # AI: Adult video site with AI keyword spam.
 phimsexai.xyz  # AI: Adult video site with AI keyword spam.
 pinimg.com  # CDN / API / tracking host of a social network (not navigated)
+pixeldojo.ai  # AI: AI image tool.
 poe.com  # general AI assistants left alone by the household (2026-11-21); user-made bots there too
 pointtoserver.com  # infrastructure / CDN / random host (not a site)
+porn.ai  # AI: Plain pornographic site.
+pornhaven.ai  # AI: Plain pornographic site.
+pornpics.chat  # AI: Plain adult pictures site.
+pornpop.ai  # AI: Plain pornographic site.
 prachatai.com  # AI: News and media website.
+premium.chat  # AI: Monetized chat platform for creators.
 promptcowboy.ai  # AI: AI prompt engineering tool.
 pstatp.com  # CDN / API / tracking host of a social network (not navigated)
 quickchat.ai  # AI: Business conversational AI platform.
@@ -144,10 +174,14 @@ roleplayerguild.com  # AI: Human roleplaying forum.
 roleplaygateway.com  # AI: Human roleplaying forum.
 roleplayrepublic.com  # AI: Human roleplay directory and community.
 roleplayrp.com  # AI: Human roleplay community.
+roulette.chat  # AI: Random chat with real people.
 sc-cdn.net  # CDN / API / tracking host of a social network (not navigated)
 sc-gw.com  # CDN / API / tracking host of a social network (not navigated)
 sc-static.net  # CDN / API / tracking host of a social network (not navigated)
+seaart.ai  # AI: General AI image generation community.
+sex-studentki.chat  # AI: Plain adult site.
 simple-roleplay.fr  # AI: Game server community.
+siray.ai  # AI: General AI tool or assistant.
 snapkit.com  # CDN / API / tracking host of a social network (not navigated)
 snssdk.com  # CDN / API / tracking host of a social network (not navigated)
 soax.com  # enterprise/school VPN or dev tool, not a kid workaround
@@ -158,11 +192,15 @@ sportingnews.com  # false positive: legitimate site
 srgchat.chat  # AI: General chat platform.
 steproleplay.com  # AI: Human roleplay forum.
 strip-chat.chat  # AI: Adult webcam or real-people chat site, not AI companion.
+strip.chat  # AI: Adult cam site with real performers.
 stripchats.chat  # AI: Adult webcam or real-people chat site, not AI companion.
+strp.chat  # AI: Adult cam site.
 su89-cdn.net  # infrastructure / CDN / random host (not a site)
+sugarlab.ai  # AI: AI image or lab tool.
 supersport.hr  # AI: Legitimate Croatian sports betting and news portal.
 t.co  # link shortener used everywhere (blocking breaks shared links)
 tailscale.com  # enterprise/school VPN or dev tool, not a kid workaround
+thotsauce.ai  # AI: Adult content site.
 tiktokcdn-eu.com  # CDN / API / tracking host of a social network (not navigated)
 tiktokcdn-us.com  # CDN / API / tracking host of a social network (not navigated)
 tiktokcdn.com  # CDN / API / tracking host of a social network (not navigated)
@@ -172,6 +210,7 @@ tiktokv.eu  # CDN / API / tracking host of a social network (not navigated)
 tiktokv.us  # CDN / API / tracking host of a social network (not navigated)
 tiktokw.eu  # CDN / API / tracking host of a social network (not navigated)
 tiktokw.us  # CDN / API / tracking host of a social network (not navigated)
+tipsy.chat  # AI: Chat service with real people.
 traffmonetizer.com  # bandwidth-sharing app backend
 ttlivecdn.com  # CDN / API / tracking host of a social network (not navigated)
 twimg.com  # CDN / API / tracking host of a social network (not navigated)
@@ -183,9 +222,12 @@ vkuser.net  # CDN / API / tracking host of a social network (not navigated)
 vkuseraudio.net  # CDN / API / tracking host of a social network (not navigated)
 waifu2x.net  # AI: Image upscaling tool, not an AI companion.
 waifulabs.com  # AI: Anime character generation tool, not an AI chat service.
+wavespeed.ai  # AI: Infrastructure or general AI tool.
+weshop.ai  # AI: E-commerce AI photography tool.
 wlvpn.com  # AI: Commercial VPN service infrastructure and signup portal.
 x-cdn-static.com  # infrastructure / CDN / random host (not a site)
 xbox-dns.ru  # DNS resolver / DoH endpoint (not a site)
+xn--ygba1c.chat  # AI: Adult chat site.
 xxvnaigfd.cc  # AI: Infrastructure domain, not an actual user-facing AI chat service.
 yeschat.ai  # AI: General AI assistant aggregator, not a character chat companion.
 yg5sjx5kzy.com  # infrastructure / CDN / random host (not a site)

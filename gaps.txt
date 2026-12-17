@@ -1,4 +1,4 @@
-# kid-web-gaps 2026-12-17: 437 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2026-12-17: 491 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list.
 # License: GPL-3.0. Source and overrides: github.com/theSiegs/kid-web-gaps
@@ -7,15 +7,20 @@
 1337x.to
 1jugarbet.com
 1win.com
+1x-cricketwin2.com
 4chan.org
 4pda.to
 4shared.com
 500px.com
 5movierulz.academy
 5movierulz.delivery
+5movierulz.dentist
+5movierulz.diamonds
 5movierulz.directory
 5movierulz.financial
 5movierulz.furniture
+5movierulz.holdings
+5movierulz.supplies
 789bingo.com
 8888.bg
 9gag.com
@@ -23,9 +28,11 @@
 adguard-vpn.online
 afun.mx
 agnai.chat
+ai-undress.ai
 aifriends.cc
 aigirlfriend69.com
 aigirlfriends.ai
+aimour.ai
 ainsfw.ai
 alltheinternet.com
 allwyn.cz
@@ -82,14 +89,20 @@ caliente.mx
 candy.ai
 case-battle.moe
 casinoplus.com.ph
+caveduck.io
+chai.ml
 character.ai
 characterai.io
 charhub.ai
 charsnap.ai
 charstar.ai
+cherrypop.ai
 chub.ai
 cochat.ai
+coolrom.com
 coral.co.uk
+craveu.ai
+crepal.ai
 crocobet.com
 crowncoinscasino.com
 croxyproxy.com
@@ -97,8 +110,11 @@ crushie.ai
 crushon.ai
 crystalbet.com
 cv666.net
+darlink.ai
 demonii.com
 dhlottery.co.kr
+dippy.ai
+discord.com
 discord.gg
 discordapp.com
 dler.org
@@ -108,10 +124,14 @@ douyin.com
 douyinliving.com
 draftkings.com
 dreamgf.ai
+dreampress.ai
+dreemy.ai
 dzen.ru
 e-hentai.org
 eksisozluk.com
 elephantbet.co.mz
+emochi.com
+eroplay.ai
 evo-games.com
 expressvpn.com
 facebook.com
@@ -126,6 +146,8 @@ filmyfly.broker
 filmyfly.care
 filmyfly.direct
 filmyfly.fish
+filmyfly.gift
+filmyfly.haus
 filmyfly.kred
 find.xenorio.xyz
 fitgirl-repacks.site
@@ -133,22 +155,28 @@ fon.bet
 forebet.com
 fortebet.ug
 fotostrana.ru
+funfun.ai
 gaisexhihi.com
 gamemania.co.ke
 ganamosbet.net
 ganamosnet.info
+generateporn.ai
 genspicy.ai
 gigablast.io
 girlfriendgpt.com
 gogoprivate.com
 gogoroyal.com
 goldbet.it
+golove.ai
 goojara.to
 gptgirlfriend.online
 grass.io
+greentrafsa.com
 grep.vim.wtf
 gzone.ph
 h4g3z1-nosafesearch.web.app
+herahaven.ai
+hifun.ai
 hiwaifu.com
 hola.org
 hollywoodbets.net
@@ -167,7 +195,9 @@ javbus.com
 javlibrary.com
 javmix.tv
 jkanime.net
+joi.ai
 joinmastodon.org
+joyfun.ai
 joyland.ai
 juan365.com
 juegosonce.es
@@ -180,6 +210,7 @@ kingdeportes.com
 kinkchat.ai
 kinogo.ec
 kinogo.online
+kupid.ai
 ladbrokes.com
 lewdchat.com
 librex.devol.it
@@ -198,10 +229,12 @@ loteriadehoy.com
 loteriasyapuestas.es
 lotoven.com
 lottomatica.it
+loveydovey.ai
 lusychat.ai
 lx.vern.cc
 lycos.com
 m.me
+makefun.ai
 mangadex.org
 mangafire.to
 mastodon.social
@@ -213,6 +246,7 @@ metasearx.com
 millionshort.com
 mirtesen.ru
 misli.az
+mistrezz.ai
 moescape.ai
 monstercrawler.com
 motiongirl.ai
@@ -227,7 +261,10 @@ mycima.cc
 mydreamcompanion.com
 mysterium.network
 mywaifu.best
+nakedly.ai
+nastia.ai
 ncore.pro
+nectar.ai
 nesine.com
 netkeiba.com
 nhentai.net
@@ -250,8 +287,10 @@ ourdream.ai
 p99nxpivfscyverz.me
 pachat.ai
 paddypower.com
+pephop.ai
 pikabu.ru
 pin.it
+pinku.ai
 pinterest.co.uk
 pinterest.com
 pinterestpresents.com
@@ -262,6 +301,7 @@ platinmods.com
 playinboss.com
 playmods.net
 pocketoption.com
+poly.ai
 polybuzz.ai
 polymarket.com
 pornolab.net
@@ -292,6 +332,7 @@ romsfun.com
 romsgames.net
 roshy.tv
 rosychat.ai
+rubii.ai
 rutracker.org
 s.tokhmi.xyz
 s.trung.fun
@@ -362,6 +403,10 @@ searxng.cups.moe
 searxng.nicfab.eu
 searxng.no-logs.com
 seasonvar.ru
+secretdesires.ai
+secrets.ai
+seelove.ai
+sexy.ai
 sisal.it
 skyvegas.com
 snai.it
@@ -383,6 +428,7 @@ superbet.ro
 superpsx.com
 supersportbet.com
 surfshark.com
+swipey.ai
 szerencsejatek.hu
 takarakuji-official.jp
 takbet.com
@@ -396,9 +442,12 @@ totogaming.am
 triunfobet.com
 truthsocial.com
 trycrush.ai
+trynectar.ai
 tumblr.com
 twitter.com
 uakinogo.io
+undressme.ai
+undresswith.ai
 urban-vpn.com
 utorrent.com
 vegamovies.lease
@@ -412,6 +461,7 @@ vk.com
 vk.me
 vk.ru
 vkontakte.ru
+waifu.cz
 waifubitches.com
 waifulab.net
 waifuoverlord.com
@@ -431,11 +481,15 @@ winner.rw
 wplay.co
 x.com
 x9fnzrtl4x8pynsf.com
+xbliss.ai
+xheat.ai
 xo.wtf
+xotic.ai
 xoul.ai
 yaplakal.com
 yesplay.bet
 yodayo.com
+yollo.ai
 zeturf.fr
 zhihu.com
 zproxy.org
