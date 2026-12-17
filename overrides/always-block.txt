@@ -53,3 +53,4 @@ secrets.ai  # AI girlfriend companion, NSFW
 nastia.ai  # AI companion, uncensored NSFW
 swipey.ai  # AI girlfriend companion
 yollo.ai  # AI role-play chat, AI girlfriend/boyfriend
+tipsy.chat  # AI character role-play chat (AI review took it for a real-people chat)

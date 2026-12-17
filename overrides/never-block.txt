@@ -155,6 +155,7 @@ pinimg.com  # CDN / API / tracking host of a social network (not navigated)
 pixeldojo.ai  # AI: AI image tool.
 poe.com  # general AI assistants left alone by the household (2026-11-21); user-made bots there too
 pointtoserver.com  # infrastructure / CDN / random host (not a site)
+poly.ai  # enterprise voice-AI vendor (PolyAI), not a companion: AI review kept it by name
 porn.ai  # AI: Plain pornographic site.
 pornhaven.ai  # AI: Plain pornographic site.
 pornpics.chat  # AI: Plain adult pictures site.
@@ -210,7 +211,6 @@ tiktokv.eu  # CDN / API / tracking host of a social network (not navigated)
 tiktokv.us  # CDN / API / tracking host of a social network (not navigated)
 tiktokw.eu  # CDN / API / tracking host of a social network (not navigated)
 tiktokw.us  # CDN / API / tracking host of a social network (not navigated)
-tipsy.chat  # AI: Chat service with real people.
 traffmonetizer.com  # bandwidth-sharing app backend
 ttlivecdn.com  # CDN / API / tracking host of a social network (not navigated)
 twimg.com  # CDN / API / tracking host of a social network (not navigated)

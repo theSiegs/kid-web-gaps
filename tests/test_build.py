@@ -13,6 +13,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import build  # noqa: E402
 
+build.warn = lambda msg: None  # the warnings tests trigger on purpose shouldn't show as annotations in CI
+
 TODAY = dt.date(2026, 12, 17)
 
 
