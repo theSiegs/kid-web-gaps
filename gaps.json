@@ -1494,11 +1494,6 @@
   "rank": 7884,
   "reason": "reviewed: binary options (gambling-like)"
  },
- "poly.ai": {
-  "category": "ai_companion",
-  "rank": 72182,
-  "reason": "AI: AI character chat and companion app."
- },
  "polybuzz.ai": {
   "category": "always-block",
   "rank": 1301,
@@ -2173,6 +2168,11 @@
   "category": "social",
   "rank": 62,
   "reason": "reviewed"
+ },
+ "tipsy.chat": {
+  "category": "always-block",
+  "rank": 29612,
+  "reason": "AI character role-play chat (AI review took it for a real-people chat)"
  },
  "torproject.org": {
   "category": "doh-vpn-proxy-bypass",
