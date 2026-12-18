@@ -16,6 +16,7 @@ aichattings.com  # AI: General conversational AI utility.
 aidating.am  # AI: Real human dating site.
 aiscore.com  # false positive: legitimate site
 alidns.com  # DNS resolver / DoH endpoint (not a site)
+allchatbots.ai  # AI: Directory of general chatbots, not a character roleplay service.
 alrugaibfurniture.com  # AI: Furniture store, unrelated domain.
 amemv.com  # CDN / API / tracking host of a social network (not navigated)
 aniroleplay.com  # AI: Human anime roleplay forum or community.
