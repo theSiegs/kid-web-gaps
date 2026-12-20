@@ -110,6 +110,7 @@ kcdroleplay.com  # AI: Video game roleplay community.
 keiba.go.jp  # false positive: legitimate site
 librechat.ai  # AI: Open source developer chat UI.
 licdn.com  # CDN / API / tracking host of a social network (not navigated)
+lightspeedworld.ai  # AI: General or business AI tech platform.
 limechat.ai  # AI: E-commerce customer service platform.
 line-apps.com  # CDN / API / tracking host of a social network (not navigated)
 line-scdn.net  # CDN / API / tracking host of a social network (not navigated)

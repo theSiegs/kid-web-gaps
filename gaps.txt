@@ -1,4 +1,4 @@
-# kid-web-gaps 2026-12-19: 595 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2026-12-20: 598 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list and
 # hand-curated search engines, dating, anonymous Q&A and stranger-chat sites.
@@ -194,11 +194,13 @@ fortebet.ug
 fotostrana.ru
 funfun.ai
 gaisexhihi.com
+gaisexhihi.pro
 gamemania.co.ke
 ganamosbet.net
 ganamosnet.info
 generateporn.ai
 genspicy.ai
+getiantem.org
 gigablast.io
 girlfriendgpt.com
 girls.chat
@@ -312,6 +314,7 @@ moviezda.net
 msport.com
 muah.ai
 mullvad.net
+musical.ly
 mwmbl.org
 myailover.net
 mychara.ai
