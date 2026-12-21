@@ -1,4 +1,4 @@
-# kid-web-gaps 2026-12-20: 598 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2026-12-21: 602 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list and
 # hand-curated search engines, dating, anonymous Q&A and stranger-chat sites.
@@ -159,6 +159,7 @@ duck.com
 duckduckgo.com
 dzen.ru
 e-hentai.org
+easyoff.ai
 ecosia.org
 eharmony.com
 eksisozluk.com
@@ -167,6 +168,7 @@ elitesingles.com
 emeraldchat.com
 emochi.com
 eroplay.ai
+erosmate.ai
 evo-games.com
 expressvpn.com
 facebook.com
@@ -486,6 +488,7 @@ seeking.com
 seelove.ai
 sexy.ai
 shagle.com
+sinfinity.ai
 sisal.it
 skout.com
 skyvegas.com
@@ -542,6 +545,7 @@ twitter.com
 uakinogo.io
 uhmegle.com
 umingle.com
+uncensoredgen.ai
 undressme.ai
 undresswith.ai
 urban-vpn.com

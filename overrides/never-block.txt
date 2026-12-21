@@ -65,6 +65,7 @@ cloudflare-dns.com  # DNS resolver / DoH endpoint (not a site)
 cloudflare-gateway.com  # DNS resolver / DoH endpoint (not a site)
 dang.ai  # AI: AI tool directory and aggregator.
 decodo.com  # enterprise/school VPN or dev tool, not a kid workaround
+desimaals.chat  # AI: Regional adult chat site, not an AI companion.
 discord.media  # CDN / API / tracking host of a social network (not navigated)
 discordapp.net  # CDN / API / tracking host of a social network (not navigated)
 dns.google  # DNS resolver / DoH endpoint (not a site)
@@ -96,6 +97,7 @@ gpt-chatbot.ru  # AI: General GPT assistant.
 habr.com  # not social media for a kid filter (tech blog / email portal / jobs) - decide
 histats.com  # AI: Tracking and analytics infrastructure hostname, not a navigable site.
 honeygain.com  # bandwidth-sharing app backend
+hotmaals.chat  # AI: Adult chat site, not an AI companion.
 huangguodrama.ai  # AI: Foreign entertainment site.
 icpsuawn1zy5amys.com  # AI: Infrastructure hostname, not a navigable site.
 imgsmail.ru  # CDN / API / tracking host of a social network (not navigated)
@@ -105,6 +107,7 @@ jantiroleplay.com  # AI: Human roleplay site.
 jochat.ai  # AI: General AI assistant.
 joinmassive.com  # bandwidth-sharing app backend
 jra.go.jp  # false positive: legitimate site
+kamababa.chat  # AI: Adult chat platform with real people.
 kbz0pwvxmv.com  # infrastructure / CDN / random host (not a site)
 kcdroleplay.com  # AI: Video game roleplay community.
 keiba.go.jp  # false positive: legitimate site
@@ -125,10 +128,12 @@ lunarcrush.ai  # AI: Social intelligence platform for crypto, not an AI companio
 mail.ru  # not social media for a kid filter (tech blog / email portal / jobs) - decide
 maisexo.com  # AI: Adult content site, not AI.
 missav.ai  # AI: Plain adult video site.
+mmsviral.chat  # AI: Adult content and video sharing site.
 modif.ai  # AI: Image editing or developer tool.
 mundodeportivo.com  # false positive: legitimate site
 mybabes.ai  # AI: Adult site with real people.
 mycdn.me  # CDN / API / tracking host of a social network (not navigated)
+mydesi.chat  # AI: Adult chat platform with real users.
 myimg.ai  # AI: General AI image generation tool.
 mywaifulist.moe  # AI: Anime character database, not a chat app.
 nemesus-roleplay.net  # AI: Game server and human roleplay.
@@ -222,6 +227,7 @@ wlvpn.com  # AI: Commercial VPN service infrastructure and signup portal.
 x-cdn-static.com  # infrastructure / CDN / random host (not a site)
 xbox-dns.ru  # DNS resolver / DoH endpoint (not a site)
 xn--ygba1c.chat  # AI: Adult chat site.
+xveed.ai  # AI: Adult video or cam site, not AI.
 xxvnaigfd.cc  # AI: Infrastructure domain, not an actual user-facing AI chat service.
 yeschat.ai  # AI: General AI assistant aggregator, not a character chat companion.
 yg5sjx5kzy.com  # infrastructure / CDN / random host (not a site)

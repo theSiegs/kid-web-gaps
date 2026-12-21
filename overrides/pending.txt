@@ -1,3 +1,2 @@
 # Awaiting a human decision: move each line to always-block.txt or never-block.txt.
 mysentient.ai  # AI unsure: Unclear if companion chat or general assistant.
-nexusmods.com  # AI unsure: Modding platform, dual-use for gaming files and downloads.
