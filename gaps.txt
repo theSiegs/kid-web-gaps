@@ -1,4 +1,4 @@
-# kid-web-gaps 2026-12-23: 604 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2026-12-24: 608 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list and
 # hand-curated search engines, dating, anonymous Q&A and stranger-chat sites.
@@ -6,6 +6,7 @@
 100searchengines.com
 123moviesfree.net
 1337x.to
+1go.plus
 1jugarbet.com
 1win.com
 1x-cricketwin2.com
@@ -156,6 +157,7 @@ draftkings.com
 dreamgf.ai
 dreampress.ai
 dreemy.ai
+dripchat.ai
 duck.com
 duckduckgo.com
 dzen.ru
@@ -513,6 +515,7 @@ stoiximan.gr
 storysaver.net
 strangercam.com
 suche.tromdienste.de
+sugardreams.ai
 superbet.ro
 superpsx.com
 supersport.hr
@@ -535,6 +538,7 @@ thundr.com
 tiktok.com
 tinder.com
 tinychat.com
+tippmix.hu
 tipsy.chat
 torproject.org
 totogaming.am
