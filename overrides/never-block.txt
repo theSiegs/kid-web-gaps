@@ -76,6 +76,7 @@ douyinpic.com  # CDN / API / tracking host of a social network (not navigated)
 douyinstatic.com  # AI: Content delivery network host, not navigable.
 douyinvod.com  # CDN / API / tracking host of a social network (not navigated)
 dtscout.com  # ad network / tracker (not a site)
+dzeninfra.ru  # AI: Infrastructure CDN hostname, not a navigable user-facing website.
 edgechat.ai  # AI: General AI assistant.
 expressapisv2.net  # infrastructure / CDN / random host (not a site)
 ezchatbot.ai  # AI: Business support chatbot.
