@@ -6,47 +6,47 @@
  },
  "123moviesfree.net": {
   "category": "anti.piracy",
-  "rank": 8499,
+  "rank": 8480,
   "reason": "reviewed"
  },
  "1337x.to": {
   "category": "anti.piracy",
-  "rank": 5446,
+  "rank": 5448,
   "reason": "reviewed"
  },
  "1go.plus": {
   "category": "gambling.mini",
-  "rank": 9998,
+  "rank": 9999,
   "reason": "AI: Online casino and gambling website."
  },
  "1jugarbet.com": {
   "category": "gambling.mini",
-  "rank": 9929,
+  "rank": 9937,
   "reason": "AI: Explicit online gambling and betting website."
  },
  "1win.com": {
   "category": "gambling.mini",
-  "rank": 8244,
+  "rank": 8222,
   "reason": "AI: Popular online gambling and betting website."
  },
  "1x-cricketwin2.com": {
   "category": "gambling.mini",
-  "rank": 2369,
+  "rank": 2295,
   "reason": "AI: Online gambling and betting website accessible to children."
  },
  "321chat.com": {
   "category": "stranger-chat",
   "reason": "open chat rooms",
-  "rank": 297230
+  "rank": 298051
  },
  "37games.com": {
   "category": "gambling.mini",
-  "rank": 9918,
+  "rank": 9889,
   "reason": "AI: Online gaming platform often featuring gambling elements."
  },
  "4chan.org": {
   "category": "social",
-  "rank": 5954,
+  "rank": 5951,
   "reason": "reviewed"
  },
  "4pda.to": {
@@ -57,126 +57,126 @@
  "4shared.com": {
   "category": "always-block",
   "reason": "file host",
-  "rank": 4263
+  "rank": 4225
  },
  "500px.com": {
   "category": "social",
-  "rank": 4297,
+  "rank": 4284,
   "reason": "reviewed"
  },
  "5movierulz.academy": {
   "category": "anti.piracy",
-  "rank": 4031,
+  "rank": 4376,
   "reason": "AI: Active piracy site hosting copyrighted movies."
  },
  "5movierulz.delivery": {
   "category": "anti.piracy",
-  "rank": 3942,
+  "rank": 4253,
   "reason": "AI: Active piracy site hosting copyrighted movies."
  },
  "5movierulz.dentist": {
   "category": "anti.piracy",
-  "rank": 2579,
+  "rank": 2476,
   "reason": "AI: Piracy site hosting illegal copyrighted movies."
  },
  "5movierulz.diamonds": {
   "category": "anti.piracy",
-  "rank": 2557,
+  "rank": 2460,
   "reason": "AI: Piracy site hosting illegal copyrighted movies."
  },
  "5movierulz.directory": {
   "category": "anti.piracy",
-  "rank": 4049,
+  "rank": 4392,
   "reason": "AI: Active piracy website hosting unauthorized movies."
  },
  "5movierulz.financial": {
   "category": "anti.piracy",
-  "rank": 2588,
+  "rank": 2485,
   "reason": "AI: Active piracy website hosting unauthorized movies."
  },
  "5movierulz.furniture": {
   "category": "anti.piracy",
-  "rank": 2585,
+  "rank": 2481,
   "reason": "AI: Active piracy website hosting unauthorized movies."
  },
  "5movierulz.holdings": {
   "category": "anti.piracy",
-  "rank": 2563,
+  "rank": 2467,
   "reason": "AI: Piracy site hosting illegal copyrighted movies."
  },
  "5movierulz.supplies": {
   "category": "anti.piracy",
-  "rank": 2583,
+  "rank": 2480,
   "reason": "AI: Piracy site hosting illegal copyrighted movies."
  },
  "789bingo.com": {
   "category": "gambling.mini",
-  "rank": 9468,
+  "rank": 9454,
   "reason": "reviewed"
  },
  "8888.bg": {
   "category": "gambling.mini",
-  "rank": 9174,
+  "rank": 9159,
   "reason": "AI: Active online gambling website."
  },
  "9gag.com": {
   "category": "social",
-  "rank": 5714,
+  "rank": 5709,
   "reason": "reviewed"
  },
  "9mod.com": {
   "category": "anti.piracy",
-  "rank": 5810,
+  "rank": 5738,
   "reason": "reviewed: modded APKs"
  },
  "adguard-vpn.online": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 1810,
+  "rank": 1829,
   "reason": "reviewed"
  },
  "adultfriendfinder.com": {
   "category": "dating",
   "reason": "",
-  "rank": 13811
+  "rank": 13815
  },
  "afun.mx": {
   "category": "gambling.mini",
-  "rank": 9540,
+  "rank": 9527,
   "reason": "reviewed"
  },
  "agnai.chat": {
   "category": "always-block",
   "reason": "AI role-play chat front end",
-  "rank": 302837
+  "rank": 301847
  },
  "ai-undress.ai": {
   "category": "ai_companion",
-  "rank": 343827,
+  "rank": 356357,
   "reason": "AI: AI undress / nude image generator."
  },
  "aifriends.cc": {
   "category": "ai_companion",
-  "rank": 220907,
+  "rank": 214426,
   "reason": "AI: AI companion chat service."
  },
  "aigirlfriend69.com": {
   "category": "ai_companion",
-  "rank": 449255,
+  "rank": 442089,
   "reason": "AI: Explicit AI girlfriend companion site."
  },
  "aigirlfriends.ai": {
   "category": "ai_companion",
-  "rank": 432313,
+  "rank": 431615,
   "reason": "AI: Explicitly an AI girlfriend and companion service."
  },
  "aimour.ai": {
   "category": "ai_companion",
-  "rank": 327504,
+  "rank": 325109,
   "reason": "AI: AI companion chat service."
  },
  "ainsfw.ai": {
   "category": "ai_companion",
-  "rank": 476140,
+  "rank": 477301,
   "reason": "AI: NSFW AI character chat platform."
  },
  "alltheinternet.com": {
@@ -186,7 +186,7 @@
  },
  "allwyn.cz": {
   "category": "gambling.mini",
-  "rank": 8837,
+  "rank": 8816,
   "reason": "reviewed"
  },
  "an1.com": {
@@ -196,113 +196,113 @@
  },
  "andisearch.com": {
   "category": "nosafesearch",
-  "rank": 192334,
+  "rank": 192035,
   "reason": "reviewed"
  },
  "anikoto.cz": {
   "category": "anti.piracy",
-  "rank": 8790,
+  "rank": 8787,
   "reason": "reviewed"
  },
  "animepahe.pw": {
   "category": "anti.piracy",
-  "rank": 7991,
+  "rank": 7998,
   "reason": "reviewed"
  },
  "aniworld.to": {
   "category": "anti.piracy",
-  "rank": 8444,
+  "rank": 8447,
   "reason": "reviewed"
  },
  "ankergames.net": {
   "category": "anti.piracy",
-  "rank": 8281,
+  "rank": 8269,
   "reason": "AI: Piracy site hosting unauthorized video game downloads."
  },
  "annas-archive.gl": {
   "category": "anti.piracy",
-  "rank": 7462,
+  "rank": 7469,
   "reason": "reviewed"
  },
  "apkaward.com": {
   "category": "anti.piracy",
-  "rank": 9747,
+  "rank": 9750,
   "reason": "AI: Sideloading app store for pirated APKs."
  },
  "apkpure.com": {
   "category": "anti.piracy",
-  "rank": 1097,
+  "rank": 1096,
   "reason": "reviewed: KEY: sideload app store bypasses FL app approval"
  },
  "apkpure.net": {
   "category": "anti.piracy",
-  "rank": 4790,
+  "rank": 4764,
   "reason": "reviewed: KEY: sideload app store"
  },
  "apkvision.org": {
   "category": "anti.piracy",
-  "rank": 1608,
+  "rank": 1607,
   "reason": "reviewed"
  },
  "aptoide.com": {
   "category": "anti.piracy",
-  "rank": 8410,
+  "rank": 8407,
   "reason": "reviewed: KEY: sideload app store"
  },
  "apuestatotal.com": {
   "category": "gambling.mini",
-  "rank": 9206,
+  "rank": 9196,
   "reason": "reviewed"
  },
  "archiveofourown.org": {
   "category": "always-block",
   "reason": "fan-fiction archive with many Explicit-rated works, no age check",
-  "rank": 1048
+  "rank": 1041
  },
  "arenaplus.ph": {
   "category": "gambling.mini",
-  "rank": 9305,
+  "rank": 9285,
   "reason": "reviewed"
  },
  "arionplay.com": {
   "category": "gambling.mini",
-  "rank": 1710,
+  "rank": 1706,
   "reason": "reviewed"
  },
  "ashleymadison.com": {
   "category": "dating",
   "reason": "",
-  "rank": 31778
+  "rank": 31829
  },
  "ask.com": {
   "category": "search-engines",
   "reason": "Ask.com",
-  "rank": 7985
+  "rank": 8012
  },
  "ask.fm": {
   "category": "anon-qa",
   "reason": "ASKfm",
-  "rank": 34518
+  "rank": 34583
  },
  "ay267.com": {
   "category": "gambling.mini",
-  "rank": 1442,
+  "rank": 1455,
   "reason": "reviewed"
  },
  "azarlive.com": {
   "category": "stranger-chat",
   "reason": "Azar (random video chat)",
-  "rank": 20262
+  "rank": 20111
  },
  "babechat.ai": {
   "category": "ai_companion",
-  "rank": 79058,
+  "rank": 79084,
   "reason": "AI: AI companion and girlfriend chat platform."
  },
  "badoo.com": {
   "category": "dating",
   "reason": "",
-  "rank": 2104
+  "rank": 2075
  },
  "baidu.com": {
   "category": "nosafesearch",
@@ -312,111 +312,116 @@
  "bazoocam.org": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 70683
+  "rank": 70676
  },
  "bet365.com": {
   "category": "gambling.mini",
-  "rank": 1121,
+  "rank": 1119,
   "reason": "reviewed"
  },
  "bet365.it": {
   "category": "gambling.mini",
-  "rank": 9343,
+  "rank": 9327,
   "reason": "reviewed"
  },
  "bet88.ph": {
   "category": "gambling.mini",
-  "rank": 9086,
+  "rank": 9099,
   "reason": "reviewed"
  },
  "bet9ja.com": {
   "category": "gambling.mini",
-  "rank": 7186,
+  "rank": 7195,
   "reason": "reviewed"
  },
  "betano.pe": {
   "category": "gambling.mini",
-  "rank": 1648,
+  "rank": 1647,
   "reason": "reviewed"
  },
  "betcity.ru": {
   "category": "gambling.mini",
-  "rank": 10910,
+  "rank": 10892,
   "reason": "reviewed"
  },
  "betclic.ci": {
   "category": "gambling.mini",
-  "rank": 9803,
+  "rank": 9800,
   "reason": "reviewed"
+ },
+ "betfair.com": {
+  "category": "gambling.mini",
+  "rank": 9807,
+  "reason": "AI: Online gambling site accessible to children."
  },
  "betflag.it": {
   "category": "gambling.mini",
-  "rank": 9090,
+  "rank": 9094,
   "reason": "reviewed"
  },
  "betika.com": {
   "category": "gambling.mini",
-  "rank": 1633,
+  "rank": 1632,
   "reason": "reviewed"
  },
  "betking.com": {
   "category": "gambling.mini",
-  "rank": 1732,
+  "rank": 1733,
   "reason": "reviewed"
  },
  "betmexico.mx": {
   "category": "gambling.mini",
-  "rank": 9248,
+  "rank": 9241,
   "reason": "reviewed"
  },
  "betpawa.cd": {
   "category": "gambling.mini",
-  "rank": 9830,
+  "rank": 9826,
   "reason": "reviewed"
  },
  "betpawa.cm": {
   "category": "gambling.mini",
-  "rank": 1750,
+  "rank": 1749,
   "reason": "reviewed"
  },
  "betpawa.co.tz": {
   "category": "gambling.mini",
-  "rank": 1736,
+  "rank": 1735,
   "reason": "reviewed"
  },
  "betpawa.co.zm": {
   "category": "gambling.mini",
-  "rank": 9934,
+  "rank": 9942,
   "reason": "AI: Gambling website accessible to children."
  },
  "betpawa.com": {
   "category": "gambling.mini",
-  "rank": 1644,
+  "rank": 1643,
   "reason": "reviewed"
  },
  "betpawa.mw": {
   "category": "gambling.mini",
-  "rank": 9856,
+  "rank": 9853,
   "reason": "AI: Gambling website directly accessible for child navigation."
  },
  "betpawa.ug": {
   "category": "gambling.mini",
-  "rank": 1741,
+  "rank": 1740,
   "reason": "reviewed"
  },
  "betterwaifu.com": {
   "category": "ai_companion",
-  "rank": 106751,
+  "rank": 105556,
   "reason": "AI: AI anime waifu chat companion."
  },
  "betway.co.mz": {
   "category": "gambling.mini",
-  "rank": 9176,
+  "rank": 9169,
   "reason": "reviewed"
  },
  "betway.co.za": {
   "category": "gambling.mini",
-  "rank": 1560,
+  "rank": 1561,
   "reason": "reviewed"
  },
  "bing.com": {
@@ -426,38 +431,38 @@
  },
  "bingoplus.com": {
   "category": "gambling.mini",
-  "rank": 1642,
+  "rank": 1640,
   "reason": "reviewed"
  },
  "bittorrent.com": {
   "category": "anti.piracy",
-  "rank": 5902,
+  "rank": 5886,
   "reason": "reviewed"
  },
  "blackle.com": {
   "category": "nosafesearch",
-  "rank": 255862,
+  "rank": 255071,
   "reason": "reviewed"
  },
  "blockaway.net": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 9340,
+  "rank": 9321,
   "reason": "reviewed: KEY: web proxy"
  },
  "bluemoonroleplaying.com": {
   "category": "always-block",
   "reason": "role-play forum with adult role-play, no age check (AI review dropped it as human role-play)",
-  "rank": 273436
+  "rank": 273255
  },
  "boo.world": {
   "category": "dating",
   "reason": "",
-  "rank": 20831
+  "rank": 20853
  },
  "botify.ai": {
   "category": "always-block",
   "reason": "AI character chat",
-  "rank": 203094
+  "rank": 202986
  },
  "bsky.app": {
   "category": "social",
@@ -466,82 +471,82 @@
  },
  "bsky.social": {
   "category": "social",
-  "rank": 10271,
+  "rank": 10381,
   "reason": "AI: Social network platform that should be blocked for children."
  },
  "bumble.com": {
   "category": "dating",
   "reason": "",
-  "rank": 3627
+  "rank": 3566
  },
  "c.ai": {
   "category": "always-block",
   "reason": "character.ai short domain",
-  "rank": 196956
+  "rank": 196764
  },
  "caesars.com": {
   "category": "always-block",
   "reason": "casino + hotels",
-  "rank": 7950
+  "rank": 7936
  },
  "caliente.mx": {
   "category": "gambling.mini",
-  "rank": 1527,
+  "rank": 1523,
   "reason": "reviewed"
  },
  "camloo.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 129086
+  "rank": 129739
  },
  "camsurf.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 146734
+  "rank": 145393
  },
  "candy.ai": {
   "category": "always-block",
   "reason": "AI girlfriend companion, NSFW",
-  "rank": 11868
+  "rank": 11819
  },
  "case-battle.moe": {
   "category": "gambling.mini",
-  "rank": 4048,
+  "rank": 4391,
   "reason": "AI: Online gambling site targeting children."
  },
  "casinoplus.com.ph": {
   "category": "gambling.mini",
-  "rank": 1573,
+  "rank": 1571,
   "reason": "reviewed"
  },
  "caveduck.io": {
   "category": "always-block",
   "reason": "AI character chat",
-  "rank": 55123
+  "rank": 55026
  },
  "chai.ml": {
   "category": "always-block",
   "reason": "AI character chat (Chai app)",
-  "rank": 76326
+  "rank": 76476
  },
  "character.ai": {
   "category": "always-block",
   "reason": "AI character chat",
-  "rank": 923
+  "rank": 922
  },
  "characterai.io": {
   "category": "always-block",
   "reason": "character.ai look-alike domain",
-  "rank": 23842
+  "rank": 23833
  },
  "charhub.ai": {
   "category": "ai_companion",
-  "rank": 207927,
+  "rank": 204370,
   "reason": "AI: AI character roleplay chat platform."
  },
  "charsnap.ai": {
   "category": "ai_companion",
-  "rank": 267709,
+  "rank": 267540,
   "reason": "AI: AI character chat tool."
  },
  "charstar.ai": {
@@ -552,7 +557,7 @@
  "chat-avenue.com": {
   "category": "stranger-chat",
   "reason": "open chat rooms",
-  "rank": 49205
+  "rank": 49171
  },
  "chatib.chat": {
   "category": "stranger-chat",
@@ -562,167 +567,167 @@
  "chatiw.com": {
   "category": "stranger-chat",
   "reason": "open chat rooms",
-  "rank": 67592
+  "rank": 67720
  },
  "chatlee.ai": {
   "category": "ai_companion",
-  "rank": 428050,
+  "rank": 419058,
   "reason": "AI: AI companion and role-play chat service for users."
  },
  "chatous.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 195174
+  "rank": 194749
  },
  "chatrandom.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 102079
+  "rank": 102088
  },
  "chatroulette.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 77525
+  "rank": 77710
  },
  "chatspin.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 90520
+  "rank": 90347
  },
  "cherrypop.ai": {
   "category": "ai_companion",
-  "rank": 406599,
+  "rank": 402548,
   "reason": "AI: AI companion or character chat service."
  },
  "chitchat.gg": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 62662
+  "rank": 63266
  },
  "chub.ai": {
   "category": "always-block",
   "reason": "AI character role-play, NSFW bots (venus.chub.ai)",
-  "rank": 41961
+  "rank": 41759
  },
  "cochat.ai": {
   "category": "ai_companion",
-  "rank": 122266,
+  "rank": 123696,
   "reason": "AI: AI companion and character chat service for users."
  },
  "coffeemeetsbagel.com": {
   "category": "dating",
   "reason": "",
-  "rank": 309411
+  "rank": 309373
  },
  "coolrom.com": {
   "category": "anti.piracy",
-  "rank": 8886,
+  "rank": 8883,
   "reason": "AI: Website offering unauthorized ROM downloads and piracy."
  },
  "coomeet.chat": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 74783
+  "rank": 74795
  },
  "coral.co.uk": {
   "category": "gambling.mini",
-  "rank": 10348,
+  "rank": 10507,
   "reason": "AI: Major online gambling and betting website."
  },
  "craveu.ai": {
   "category": "ai_companion",
-  "rank": 243683,
+  "rank": 240341,
   "reason": "AI: AI companion and character chat platform."
  },
  "crepal.ai": {
   "category": "ai_companion",
-  "rank": 552712,
+  "rank": 556280,
   "reason": "AI: AI companion service."
  },
  "crocobet.com": {
   "category": "gambling.mini",
-  "rank": 8560,
+  "rank": 8546,
   "reason": "AI: Gambling and sports betting platform."
  },
  "crowncoinscasino.com": {
   "category": "gambling.mini",
-  "rank": 6543,
+  "rank": 6532,
   "reason": "reviewed"
  },
  "croxyproxy.com": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 1577,
+  "rank": 1575,
   "reason": "reviewed: KEY: web proxy"
  },
  "crushie.ai": {
   "category": "ai_companion",
-  "rank": 36979,
+  "rank": 36795,
   "reason": "AI: AI companion and character chat."
  },
  "crushon.ai": {
   "category": "always-block",
   "reason": "AI companion role-play, NSFW",
-  "rank": 6619
+  "rank": 6615
  },
  "crystalbet.com": {
   "category": "gambling.mini",
-  "rank": 9685,
+  "rank": 9686,
   "reason": "reviewed"
  },
  "cv666.net": {
   "category": "gambling.mini",
-  "rank": 9470,
+  "rank": 9472,
   "reason": "reviewed"
  },
  "darlink.ai": {
   "category": "ai_companion",
-  "rank": 268408,
+  "rank": 267996,
   "reason": "AI: AI companion service."
  },
  "demonii.com": {
   "category": "anti.piracy",
-  "rank": 5468,
+  "rank": 5469,
   "reason": "reviewed"
  },
  "dhlottery.co.kr": {
   "category": "gambling.mini",
-  "rank": 9202,
+  "rank": 9191,
   "reason": "reviewed"
  },
  "dippy.ai": {
   "category": "ai_companion",
-  "rank": 386028,
+  "rank": 382139,
   "reason": "AI: AI character role-play chat service."
  },
  "dirtyroulette.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 67253
+  "rank": 67228
  },
  "discord.com": {
   "category": "always-block",
   "reason": "chat / voice social network; HaGeZi social dropped it 2026-12 (discord.gg is still listed)",
-  "rank": 186
+  "rank": 187
  },
  "discord.gg": {
   "category": "social",
-  "rank": 175,
+  "rank": 177,
   "reason": "reviewed"
  },
  "discordapp.com": {
   "category": "social",
-  "rank": 824,
+  "rank": 823,
   "reason": "reviewed"
  },
  "dler.org": {
   "category": "anti.piracy",
-  "rank": 5537,
+  "rank": 5532,
   "reason": "reviewed"
  },
  "dogpile.com": {
   "category": "search-engines",
   "reason": "Dogpile metasearch",
-  "rank": 28127
+  "rank": 28189
  },
  "dopple.ai": {
   "category": "always-block",
@@ -731,13 +736,13 @@
  },
  "douban.com": {
   "category": "social",
-  "rank": 2492,
+  "rank": 2510,
   "reason": "reviewed"
  },
  "doublelist.com": {
   "category": "dating",
   "reason": "personals",
-  "rank": 8595
+  "rank": 8586
  },
  "douyin.com": {
   "category": "social",
@@ -747,42 +752,42 @@
  "douyinliving.com": {
   "category": "always-block",
   "reason": "live-streaming social",
-  "rank": 1165
+  "rank": 1160
  },
  "draftkings.com": {
   "category": "gambling.mini",
-  "rank": 4706,
+  "rank": 4690,
   "reason": "reviewed"
  },
  "dreamgf.ai": {
   "category": "always-block",
   "reason": "AI girlfriend companion, NSFW",
-  "rank": 253993
+  "rank": 252546
  },
  "dreampress.ai": {
   "category": "ai_companion",
-  "rank": 453324,
+  "rank": 452932,
   "reason": "AI: AI companion or character generator."
  },
  "dreemy.ai": {
   "category": "ai_companion",
-  "rank": 118933,
+  "rank": 118281,
   "reason": "AI: AI companion chat service."
  },
  "dripchat.ai": {
   "category": "ai_companion",
-  "rank": 477153,
+  "rank": 471693,
   "reason": "AI: AI companion and role-play chat service."
  },
  "duck.com": {
   "category": "search-engines",
   "reason": "DuckDuckGo short domain",
-  "rank": 200107
+  "rank": 198984
  },
  "duckduckgo.com": {
   "category": "search-engines",
   "reason": "DuckDuckGo",
-  "rank": 498
+  "rank": 499
  },
  "dzen.ru": {
   "category": "social",
@@ -791,67 +796,67 @@
  },
  "e-hentai.org": {
   "category": "anti.piracy",
-  "rank": 1386,
+  "rank": 1383,
   "reason": "reviewed"
  },
  "easyoff.ai": {
   "category": "ai_companion",
-  "rank": 207354,
+  "rank": 204050,
   "reason": "AI: AI undress and nude image generator."
  },
  "ecosia.org": {
   "category": "search-engines",
   "reason": "Ecosia",
-  "rank": 1043
+  "rank": 1044
  },
  "eharmony.com": {
   "category": "dating",
   "reason": "",
-  "rank": 28388
+  "rank": 28450
  },
  "eksisozluk.com": {
   "category": "social",
-  "rank": 7096,
+  "rank": 7129,
   "reason": "reviewed"
  },
  "elephantbet.co.mz": {
   "category": "gambling.mini",
-  "rank": 9936,
+  "rank": 9944,
   "reason": "AI: Gambling website accessible to children."
  },
  "elitesingles.com": {
   "category": "dating",
   "reason": "",
-  "rank": 156482
+  "rank": 156543
  },
  "emeraldchat.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 116048
+  "rank": 117072
  },
  "emochi.com": {
   "category": "always-block",
   "reason": "AI character role-play chat, uncensored",
-  "rank": 5671
+  "rank": 5602
  },
  "eroplay.ai": {
   "category": "ai_companion",
-  "rank": 345200,
+  "rank": 350990,
   "reason": "AI: AI adult role-play chat service."
  },
  "erosmate.ai": {
   "category": "ai_companion",
-  "rank": 470874,
+  "rank": 467196,
   "reason": "AI: AI companion and role-play chat service."
  },
  "evo-games.com": {
   "category": "gambling.mini",
-  "rank": 1458,
+  "rank": 1460,
   "reason": "reviewed"
  },
  "expressvpn.com": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 4807,
+  "rank": 4801,
   "reason": "reviewed"
  },
  "facebook.com": {
@@ -861,17 +866,17 @@
  },
  "fanduel.com": {
   "category": "gambling.mini",
-  "rank": 2048,
+  "rank": 2089,
   "reason": "reviewed"
  },
  "fantachat.ai": {
   "category": "ai_companion",
-  "rank": 308259,
+  "rank": 305665,
   "reason": "AI: AI fantasy roleplay companion."
  },
  "fb.com": {
   "category": "social",
-  "rank": 709,
+  "rank": 712,
   "reason": "reviewed"
  },
  "fb.me": {
@@ -881,62 +886,62 @@
  },
  "fb.watch": {
   "category": "social",
-  "rank": 2034,
+  "rank": 2036,
   "reason": "reviewed"
  },
  "fdating.com": {
   "category": "dating",
   "reason": "",
-  "rank": 8806
+  "rank": 8814
  },
  "fdj.fr": {
   "category": "gambling.mini",
-  "rank": 8245,
+  "rank": 8238,
   "reason": "reviewed"
  },
  "fdown.net": {
   "category": "anti.piracy",
-  "rank": 1389,
+  "rank": 1385,
   "reason": "reviewed"
  },
  "feeld.co": {
   "category": "dating",
   "reason": "",
-  "rank": 141148
+  "rank": 141304
  },
  "filmyfly.broker": {
   "category": "anti.piracy",
-  "rank": 4034,
+  "rank": 4379,
   "reason": "AI: Active piracy site distributing illegal content."
  },
  "filmyfly.care": {
   "category": "anti.piracy",
-  "rank": 4035,
+  "rank": 4380,
   "reason": "AI: Active piracy website offering illegal downloads."
  },
  "filmyfly.direct": {
   "category": "anti.piracy",
-  "rank": 2589,
+  "rank": 2484,
   "reason": "AI: Active piracy website hosting unauthorized movies."
  },
  "filmyfly.fish": {
   "category": "anti.piracy",
-  "rank": 2587,
+  "rank": 2483,
   "reason": "AI: Active piracy website hosting unauthorized movies."
  },
  "filmyfly.gift": {
   "category": "anti.piracy",
-  "rank": 2582,
+  "rank": 2479,
   "reason": "AI: Piracy site providing unauthorized movie downloads."
  },
  "filmyfly.haus": {
   "category": "anti.piracy",
-  "rank": 2560,
+  "rank": 2462,
   "reason": "AI: Piracy site providing unauthorized movie downloads."
  },
  "filmyfly.kred": {
   "category": "anti.piracy",
-  "rank": 2581,
+  "rank": 2478,
   "reason": "AI: Active piracy website hosting unauthorized movies."
  },
  "find.xenorio.xyz": {
@@ -946,77 +951,77 @@
  },
  "fitgirl-repacks.site": {
   "category": "anti.piracy",
-  "rank": 8052,
+  "rank": 8051,
   "reason": "reviewed"
  },
  "fon.bet": {
   "category": "gambling.mini",
-  "rank": 6823,
+  "rank": 6833,
   "reason": "reviewed"
  },
  "forebet.com": {
   "category": "always-block",
   "reason": "sports predictions, betting-adjacent",
-  "rank": 1520
+  "rank": 1516
  },
  "fortebet.ug": {
   "category": "gambling.mini",
-  "rank": 9914,
+  "rank": 9922,
   "reason": "AI: Gambling and sports betting website."
  },
  "fotostrana.ru": {
   "category": "social",
-  "rank": 5683,
+  "rank": 5697,
   "reason": "reviewed"
  },
  "funfun.ai": {
   "category": "ai_companion",
-  "rank": 444904,
+  "rank": 445143,
   "reason": "AI: AI character chat platform."
  },
  "gaisexhihi.com": {
   "category": "ai_companion",
-  "rank": 140670,
+  "rank": 134779,
   "reason": "AI: Explicitly named AI companion and character chat website."
  },
  "gaisexhihi.pro": {
   "category": "ai_companion",
-  "rank": 324236,
+  "rank": 311563,
   "reason": "AI: Explicit adult AI companion service."
  },
  "gamemania.co.ke": {
   "category": "gambling.mini",
-  "rank": 2370,
+  "rank": 2293,
   "reason": "reviewed"
  },
  "ganamosbet.net": {
   "category": "gambling.mini",
-  "rank": 9840,
+  "rank": 9836,
   "reason": "AI: Online casino and gambling site."
  },
  "ganamosnet.info": {
   "category": "gambling.mini",
-  "rank": 9937,
+  "rank": 9945,
   "reason": "AI: Gambling website accessible to children."
  },
  "generateporn.ai": {
   "category": "ai_companion",
-  "rank": 397106,
+  "rank": 406321,
   "reason": "AI: AI adult image generator."
  },
  "genspicy.ai": {
   "category": "ai_companion",
-  "rank": 108601,
+  "rank": 108953,
   "reason": "AI: Spicy AI character roleplay platform."
  },
  "getiantem.org": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 8394,
+  "rank": 8226,
   "reason": "AI: Lantern VPN proxy used to bypass parental web filters."
  },
  "getjuicy.ai": {
   "category": "ai_companion",
-  "rank": 378096,
+  "rank": 339159,
   "reason": "AI: AI companion and role-play chat service."
  },
  "gigablast.io": {
@@ -1032,7 +1037,7 @@
  "girls.chat": {
   "category": "stranger-chat",
   "reason": "chat with strangers",
-  "rank": 69780
+  "rank": 69930
  },
  "gogoprivate.com": {
   "category": "nosafesearch",
@@ -1041,37 +1046,37 @@
  },
  "gogoroyal.com": {
   "category": "gambling.mini",
-  "rank": 9447,
+  "rank": 9458,
   "reason": "reviewed"
  },
  "goldbet.it": {
   "category": "gambling.mini",
-  "rank": 8514,
+  "rank": 8503,
   "reason": "reviewed"
  },
  "golove.ai": {
   "category": "ai_companion",
-  "rank": 181205,
+  "rank": 180977,
   "reason": "AI: AI companion service."
  },
  "goojara.to": {
   "category": "anti.piracy",
-  "rank": 1658,
+  "rank": 1661,
   "reason": "reviewed"
  },
  "gptgirlfriend.online": {
   "category": "ai_companion",
-  "rank": 34374,
+  "rank": 34438,
   "reason": "AI: AI girlfriend chat service."
  },
  "grass.io": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 16675,
+  "rank": 16702,
   "reason": "AI: Allows bypassing web filters and proxies."
  },
  "greentrafsa.com": {
   "category": "gambling.mini",
-  "rank": 5050,
+  "rank": 5049,
   "reason": "AI: Online gambling platform accessible for page navigation."
  },
  "grep.vim.wtf": {
@@ -1082,11 +1087,11 @@
  "grindr.com": {
   "category": "dating",
   "reason": "",
-  "rank": 2010
+  "rank": 2031
  },
  "gzone.ph": {
   "category": "gambling.mini",
-  "rank": 2339,
+  "rank": 2269,
   "reason": "reviewed"
  },
  "h4g3z1-nosafesearch.web.app": {
@@ -1097,92 +1102,92 @@
  "happn.com": {
   "category": "dating",
   "reason": "",
-  "rank": 120780
+  "rank": 120853
  },
  "herahaven.ai": {
   "category": "ai_companion",
-  "rank": 376389,
+  "rank": 375535,
   "reason": "AI: AI companion chat platform."
  },
  "hifun.ai": {
   "category": "ai_companion",
-  "rank": 336490,
+  "rank": 336192,
   "reason": "AI: AI character chat service."
  },
  "hily.com": {
   "category": "dating",
   "reason": "",
-  "rank": 22744
+  "rank": 22577
  },
  "hinge.co": {
   "category": "dating",
   "reason": "",
-  "rank": 53071
+  "rank": 52958
  },
  "hiwaifu.com": {
   "category": "ai_companion",
-  "rank": 5151,
+  "rank": 5095,
   "reason": "AI: AI waifu companion app."
  },
  "hola.org": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 5096,
+  "rank": 5093,
   "reason": "reviewed: VPN/proxy extension"
  },
  "holla.world": {
   "category": "stranger-chat",
   "reason": "HOLLA (random video chat)",
-  "rank": 314092
+  "rank": 315325
  },
  "hollywoodbets.net": {
   "category": "gambling.mini",
-  "rank": 1427,
+  "rank": 1429,
   "reason": "reviewed"
  },
  "honeychat.bot": {
   "category": "ai_companion",
-  "rank": 315687,
+  "rank": 316807,
   "reason": "AI: AI companion chatbot."
  },
  "hornet.com": {
   "category": "dating",
   "reason": "",
-  "rank": 25784
+  "rank": 25660
  },
  "hornyaichat.net": {
   "category": "ai_companion",
-  "rank": 365397,
+  "rank": 366731,
   "reason": "AI: NSFW AI companion chat."
  },
  "hsselite.com": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 7279,
+  "rank": 7274,
   "reason": "reviewed"
  },
  "ichancy.com": {
   "category": "gambling.mini",
-  "rank": 9406,
+  "rank": 9397,
   "reason": "AI: Online gambling site directly accessible by children."
  },
  "ifriend.ai": {
   "category": "ai_companion",
-  "rank": 53375,
+  "rank": 52809,
   "reason": "AI: AI companion app."
  },
  "igram.world": {
   "category": "anti.piracy",
-  "rank": 9217,
+  "rank": 9199,
   "reason": "reviewed"
  },
  "indown.io": {
   "category": "anti.piracy",
-  "rank": 1707,
+  "rank": 1708,
   "reason": "reviewed"
  },
  "info.com": {
   "category": "search-engines",
   "reason": "Info.com metasearch",
-  "rank": 89285
+  "rank": 90568
  },
  "instagram.com": {
   "category": "social",
@@ -1191,132 +1196,132 @@
  },
  "interbet.co.za": {
   "category": "gambling.mini",
-  "rank": 9821,
+  "rank": 9819,
   "reason": "reviewed"
  },
  "itorrents-igruha.org": {
   "category": "anti.piracy",
-  "rank": 9145,
+  "rank": 9140,
   "reason": "reviewed"
  },
  "janitorai.com": {
   "category": "always-block",
   "reason": "AI character role-play chat, NSFW bots",
-  "rank": 1225
+  "rank": 1226
  },
  "javbus.com": {
   "category": "anti.piracy",
-  "rank": 8601,
+  "rank": 8603,
   "reason": "reviewed"
  },
  "javlibrary.com": {
   "category": "anti.piracy",
-  "rank": 8426,
+  "rank": 8427,
   "reason": "reviewed"
  },
  "javmix.tv": {
   "category": "anti.piracy",
-  "rank": 9866,
+  "rank": 9855,
   "reason": "reviewed"
  },
  "jkanime.net": {
   "category": "anti.piracy",
-  "rank": 8523,
+  "rank": 8499,
   "reason": "reviewed"
  },
  "joi.ai": {
   "category": "ai_companion",
-  "rank": 124995,
+  "rank": 124281,
   "reason": "AI: AI adult character chat service."
  },
  "joingy.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 73330
+  "rank": 73293
  },
  "joinmastodon.org": {
   "category": "social",
-  "rank": 5932,
+  "rank": 5925,
   "reason": "AI: Social network homepage accessible to children."
  },
  "joyfun.ai": {
   "category": "ai_companion",
-  "rank": 168149,
+  "rank": 168025,
   "reason": "AI: AI character chat service."
  },
  "joyland.ai": {
   "category": "always-block",
   "reason": "AI character role-play chat",
-  "rank": 97224
+  "rank": 97082
  },
  "juan365.com": {
   "category": "gambling.mini",
-  "rank": 9641,
+  "rank": 9637,
   "reason": "reviewed"
  },
  "juegosonce.es": {
   "category": "gambling.mini",
-  "rank": 2363,
+  "rank": 2287,
   "reason": "reviewed"
  },
  "juicychat.ai": {
   "category": "ai_companion",
-  "rank": 39143,
+  "rank": 39032,
   "reason": "AI: NSFW AI companion chat."
  },
  "jumpjump.io": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 6546,
+  "rank": 6484,
   "reason": "reviewed"
  },
  "kalshi.com": {
   "category": "gambling.mini",
-  "rank": 5818,
+  "rank": 5802,
   "reason": "reviewed: prediction market"
  },
  "kdreams.jp": {
   "category": "gambling.mini",
-  "rank": 8964,
+  "rank": 8962,
   "reason": "reviewed"
  },
  "kindroid.ai": {
   "category": "always-block",
   "reason": "AI companion",
-  "rank": 56176
+  "rank": 55810
  },
  "kingdeportes.com": {
   "category": "gambling.mini",
-  "rank": 9939,
+  "rank": 9947,
   "reason": "AI: Gambling website accessible to children."
  },
  "kinkchat.ai": {
   "category": "ai_companion",
-  "rank": 443261,
+  "rank": 453935,
   "reason": "AI: AI chat service with adult and roleplay themes."
  },
  "kinogo.ec": {
   "category": "anti.piracy",
-  "rank": 8299,
+  "rank": 8291,
   "reason": "reviewed"
  },
  "kinogo.online": {
   "category": "anti.piracy",
-  "rank": 8317,
+  "rank": 8325,
   "reason": "reviewed"
  },
  "kupid.ai": {
   "category": "ai_companion",
-  "rank": 261209,
+  "rank": 263043,
   "reason": "AI: AI girlfriend and companion chat."
  },
  "ladbrokes.com": {
   "category": "gambling.mini",
-  "rank": 5320,
+  "rank": 5334,
   "reason": "reviewed"
  },
  "lewdchat.com": {
   "category": "ai_companion",
-  "rank": 369383,
+  "rank": 361398,
   "reason": "AI: NSFW AI companion and character role-play chat service."
  },
  "librex.devol.it": {
@@ -1341,43 +1346,43 @@
  },
  "like-video.com": {
   "category": "social",
-  "rank": 8843,
+  "rank": 8855,
   "reason": "reviewed"
  },
  "like.video": {
   "category": "social",
-  "rank": 3166,
+  "rank": 3150,
   "reason": "reviewed"
  },
  "likee.video": {
   "category": "social",
-  "rank": 6935,
+  "rank": 6931,
   "reason": "reviewed"
  },
  "lin.ee": {
   "category": "social",
-  "rank": 2277,
+  "rank": 2306,
   "reason": "reviewed"
  },
  "line.me": {
   "category": "social",
-  "rank": 428,
+  "rank": 430,
   "reason": "reviewed"
  },
  "liteapks.com": {
   "category": "anti.piracy",
-  "rank": 1497,
+  "rank": 1499,
   "reason": "reviewed: modded APKs"
  },
  "lk21official.cc": {
   "category": "anti.piracy",
-  "rank": 1664,
+  "rank": 1665,
   "reason": "reviewed"
  },
  "lmk.chat": {
   "category": "anon-qa",
   "reason": "LMK (anonymous chat / make friends)",
-  "rank": 174978
+  "rank": 175394
  },
  "lookmovie2.to": {
   "category": "anti.piracy",
@@ -1386,37 +1391,37 @@
  },
  "loteriadehoy.com": {
   "category": "gambling.mini",
-  "rank": 1755,
+  "rank": 1756,
   "reason": "reviewed"
  },
  "loteriasyapuestas.es": {
   "category": "gambling.mini",
-  "rank": 8611,
+  "rank": 8609,
   "reason": "reviewed"
  },
  "lotoven.com": {
   "category": "gambling.mini",
-  "rank": 9940,
+  "rank": 9948,
   "reason": "AI: Gambling website accessible to children."
  },
  "lottomatica.it": {
   "category": "gambling.mini",
-  "rank": 8724,
+  "rank": 8734,
   "reason": "reviewed"
  },
  "loveydovey.ai": {
   "category": "ai_companion",
-  "rank": 436789,
+  "rank": 438741,
   "reason": "AI: AI companion service."
  },
  "lovoo.com": {
   "category": "dating",
   "reason": "",
-  "rank": 61767
+  "rank": 63605
  },
  "lusychat.ai": {
   "category": "ai_companion",
-  "rank": 46350,
+  "rank": 46246,
   "reason": "AI: AI companion chat platform."
  },
  "lx.vern.cc": {
@@ -1426,48 +1431,48 @@
  },
  "lycos.com": {
   "category": "nosafesearch",
-  "rank": 5991,
+  "rank": 6049,
   "reason": "reviewed"
  },
  "m.me": {
   "category": "social",
-  "rank": 2043,
+  "rank": 2044,
   "reason": "reviewed"
  },
  "makefun.ai": {
   "category": "ai_companion",
-  "rank": 157510,
+  "rank": 157202,
   "reason": "AI: AI character chat platform."
  },
  "mangadex.org": {
   "category": "always-block",
   "reason": "manga reader, unmoderated adult content",
-  "rank": 5764
+  "rank": 5763
  },
  "mangafire.to": {
   "category": "anti.piracy",
-  "rank": 7328,
+  "rank": 7344,
   "reason": "reviewed"
  },
  "marshmallow-qa.com": {
   "category": "anon-qa",
   "reason": "Marshmallow (anonymous question box)",
-  "rank": 58315
+  "rank": 58236
  },
  "mastodon.social": {
   "category": "social",
-  "rank": 2678,
+  "rank": 2683,
   "reason": "reviewed"
  },
  "match.com": {
   "category": "dating",
   "reason": "",
-  "rank": 2919
+  "rank": 2820
  },
  "mediafire.com": {
   "category": "always-block",
   "reason": "file host",
-  "rank": 758
+  "rank": 755
  },
  "meetchat.chat": {
   "category": "stranger-chat",
@@ -1477,27 +1482,27 @@
  "meetme.com": {
   "category": "dating",
   "reason": "meet new people / dating",
-  "rank": 24606
+  "rank": 25021
  },
  "mega.co.nz": {
   "category": "always-block",
   "reason": "file host, also piracy",
-  "rank": 526
+  "rank": 523
  },
  "mega.nz": {
   "category": "always-block",
   "reason": "file host, also piracy",
-  "rank": 2025
+  "rank": 2027
  },
  "messenger.com": {
   "category": "social",
-  "rank": 2217,
+  "rank": 2223,
   "reason": "reviewed"
  },
  "metager.org": {
   "category": "search-engines",
   "reason": "MetaGer metasearch",
-  "rank": 230329
+  "rank": 230286
  },
  "metasearx.com": {
   "category": "nosafesearch",
@@ -1506,53 +1511,53 @@
  },
  "millionshort.com": {
   "category": "nosafesearch",
-  "rank": 896789,
+  "rank": 898027,
   "reason": "reviewed"
  },
  "mingle2.com": {
   "category": "dating",
   "reason": "",
-  "rank": 38863
+  "rank": 38764
  },
  "minichat.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 165760
+  "rank": 162570
  },
  "mirtesen.ru": {
   "category": "social",
-  "rank": 3153,
+  "rank": 3160,
   "reason": "reviewed"
  },
  "misli.az": {
   "category": "gambling.mini",
-  "rank": 9114,
+  "rank": 9118,
   "reason": "reviewed"
  },
  "mistrezz.ai": {
   "category": "ai_companion",
-  "rank": 280962,
+  "rank": 294978,
   "reason": "AI: AI companion role-play service."
  },
  "moescape.ai": {
   "category": "always-block",
   "reason": "AI character chat and images (formerly Yodayo)",
-  "rank": 48324
+  "rank": 48264
  },
  "mojeek.com": {
   "category": "search-engines",
   "reason": "Mojeek",
-  "rank": 31459
+  "rank": 31454
  },
  "monkey.app": {
   "category": "stranger-chat",
   "reason": "Monkey (random video chat)",
-  "rank": 18706
+  "rank": 18681
  },
  "monkey.cool": {
   "category": "stranger-chat",
   "reason": "Monkey",
-  "rank": 48354
+  "rank": 48551
  },
  "monstercrawler.com": {
   "category": "nosafesearch",
@@ -1561,137 +1566,137 @@
  },
  "motiongirl.ai": {
   "category": "ai_companion",
-  "rank": 693896,
+  "rank": 704683,
   "reason": "AI: AI girlfriend and companion chat service."
  },
  "moviezda.net": {
   "category": "anti.piracy",
-  "rank": 4054,
+  "rank": 4397,
   "reason": "AI: Mirror domain for piracy streaming."
  },
  "msport.com": {
   "category": "gambling.mini",
-  "rank": 7644,
+  "rank": 7647,
   "reason": "reviewed"
  },
  "muah.ai": {
   "category": "always-block",
   "reason": "AI companion, NSFW",
-  "rank": 293662
+  "rank": 294809
  },
  "mullvad.net": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 5846,
+  "rank": 5837,
   "reason": "reviewed"
  },
  "musical.ly": {
   "category": "social",
-  "rank": 9730,
+  "rank": 9706,
   "reason": "AI: Social media platform matching the blocking criteria."
  },
  "mwmbl.org": {
   "category": "nosafesearch",
-  "rank": 530262,
+  "rank": 522200,
   "reason": "reviewed"
  },
  "myailover.net": {
   "category": "ai_companion",
-  "rank": 85801,
+  "rank": 85697,
   "reason": "AI: AI romantic companion service."
  },
  "mychara.ai": {
   "category": "ai_companion",
-  "rank": 225162,
+  "rank": 212099,
   "reason": "AI: AI character creation and chat."
  },
  "mycima.cc": {
   "category": "anti.piracy",
-  "rank": 9253,
+  "rank": 9246,
   "reason": "reviewed"
  },
  "mydreamcompanion.com": {
   "category": "ai_companion",
-  "rank": 68340,
+  "rank": 69765,
   "reason": "AI: AI companion and girlfriend service."
  },
  "mysterium.network": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 4029,
+  "rank": 4019,
   "reason": "reviewed"
  },
  "mywaifu.best": {
   "category": "ai_companion",
-  "rank": 41501,
+  "rank": 41239,
   "reason": "AI: AI waifu chat service."
  },
  "nakedly.ai": {
   "category": "ai_companion",
-  "rank": 563306,
+  "rank": 607766,
   "reason": "AI: AI undress image generator."
  },
  "nastia.ai": {
   "category": "always-block",
   "reason": "AI companion, uncensored NSFW",
-  "rank": 66572
+  "rank": 66513
  },
  "ncore.pro": {
   "category": "anti.piracy",
-  "rank": 8860,
+  "rank": 8862,
   "reason": "reviewed"
  },
  "nectar.ai": {
   "category": "ai_companion",
-  "rank": 155902,
+  "rank": 154858,
   "reason": "AI: AI companion and girlfriend chat platform."
  },
  "nesine.com": {
   "category": "gambling.mini",
-  "rank": 1449,
+  "rank": 1450,
   "reason": "reviewed"
  },
  "netkeiba.com": {
   "category": "gambling.mini",
-  "rank": 1346,
+  "rank": 1347,
   "reason": "reviewed"
  },
  "ngl.link": {
   "category": "anon-qa",
   "reason": "NGL",
-  "rank": 8577
+  "rank": 8571
  },
  "nhentai.net": {
   "category": "anti.piracy",
-  "rank": 4363,
+  "rank": 4330,
   "reason": "reviewed"
  },
  "ninogaming.com": {
   "category": "gambling.mini",
-  "rank": 9666,
+  "rank": 9664,
   "reason": "reviewed"
  },
  "nomi.ai": {
   "category": "always-block",
   "reason": "AI companion",
-  "rank": 100119
+  "rank": 99464
  },
  "nordvpn.com": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 2269,
+  "rank": 2309,
   "reason": "reviewed"
  },
  "nsfwcharai.com": {
   "category": "ai_companion",
-  "rank": 499178,
+  "rank": 498857,
   "reason": "AI: Explicit AI character chat service unsuitable for children."
  },
  "nustargame.com": {
   "category": "gambling.mini",
-  "rank": 1659,
+  "rank": 1657,
   "reason": "reviewed"
  },
  "nyaa.si": {
   "category": "anti.piracy",
-  "rank": 6189,
+  "rank": 6198,
   "reason": "reviewed"
  },
  "o5.gg": {
@@ -1701,7 +1706,7 @@
  },
  "oasisnet.app": {
   "category": "gambling.mini",
-  "rank": 9942,
+  "rank": 9950,
   "reason": "AI: Gambling website accessible to children."
  },
  "odibets.com": {
@@ -1711,7 +1716,7 @@
  },
  "odysee.com": {
   "category": "social",
-  "rank": 10106,
+  "rank": 10194,
   "reason": "AI: Video social network with minimal moderation."
  },
  "offtheradar.info": {
@@ -1721,112 +1726,112 @@
  },
  "ok.ru": {
   "category": "social",
-  "rank": 365,
+  "rank": 363,
   "reason": "reviewed"
  },
  "okbet.com": {
   "category": "gambling.mini",
-  "rank": 9004,
+  "rank": 8999,
   "reason": "reviewed"
  },
  "okcupid.com": {
   "category": "dating",
   "reason": "",
-  "rank": 17814
+  "rank": 17892
  },
  "olimpbet.kz": {
   "category": "gambling.mini",
-  "rank": 9110,
+  "rank": 9114,
   "reason": "AI: Online betting and gambling platform needing restriction."
  },
  "ome.tv": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 7034
+  "rank": 7038
  },
  "omegle.com": {
   "category": "stranger-chat",
   "reason": "closed 2023, the name still draws visitors to clones",
-  "rank": 43107
+  "rank": 43072
  },
  "omegleweb.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 40219
+  "rank": 42064
  },
  "ometv.chat": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 35438
+  "rank": 35309
  },
  "onlyfans.com": {
   "category": "social",
-  "rank": 816,
+  "rank": 818,
   "reason": "reviewed"
  },
  "ourdream.ai": {
   "category": "always-block",
   "reason": "AI companion, NSFW",
-  "rank": 9825
+  "rank": 9769
  },
  "ourtime.com": {
   "category": "dating",
   "reason": "",
-  "rank": 17575
+  "rank": 17573
  },
  "p99nxpivfscyverz.me": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 5788,
+  "rank": 5789,
   "reason": "AI: Randomized domain name strongly indicative of a dynamic proxy bypass tool."
  },
  "pachat.ai": {
   "category": "ai_companion",
-  "rank": 192482,
+  "rank": 187856,
   "reason": "AI: AI companion and character role-play chat platform."
  },
  "paddypower.com": {
   "category": "gambling.mini",
-  "rank": 2766,
+  "rank": 2768,
   "reason": "reviewed"
  },
  "peing.net": {
   "category": "anon-qa",
   "reason": "Peing (question box)",
-  "rank": 205872
+  "rank": 208090
  },
  "pephop.ai": {
   "category": "ai_companion",
-  "rank": 571409,
+  "rank": 576958,
   "reason": "AI: AI character role-play chat service."
  },
  "petalsearch.com": {
   "category": "search-engines",
   "reason": "Petal Search (Huawei)",
-  "rank": 56248
+  "rank": 56195
  },
  "pikabu.ru": {
   "category": "social",
-  "rank": 931,
+  "rank": 933,
   "reason": "reviewed"
  },
  "pin.it": {
   "category": "social",
-  "rank": 4776,
+  "rank": 4777,
   "reason": "reviewed"
  },
  "pinku.ai": {
   "category": "ai_companion",
-  "rank": 442168,
+  "rank": 439724,
   "reason": "AI: AI companion service."
  },
  "pinterest.co.uk": {
   "category": "social",
-  "rank": 6900,
+  "rank": 6915,
   "reason": "reviewed"
  },
  "pinterest.com": {
   "category": "social",
-  "rank": 53,
+  "rank": 54,
   "reason": "reviewed"
  },
  "pinterestpresents.com": {
@@ -1837,61 +1842,61 @@
  "pixai.art": {
   "category": "always-block",
   "reason": "AI character images and chat",
-  "rank": 6645
+  "rank": 6640
  },
  "pixelchat.ai": {
   "category": "always-block",
   "reason": "AI character role-play chat, rated 18+",
-  "rank": 363602
+  "rank": 360999
  },
  "planetwin365.it": {
   "category": "gambling.mini",
-  "rank": 9231,
+  "rank": 9217,
   "reason": "reviewed"
  },
  "platinmods.com": {
   "category": "anti.piracy",
-  "rank": 8112,
+  "rank": 8108,
   "reason": "reviewed: modded APKs"
  },
  "playinboss.com": {
   "category": "gambling.mini",
-  "rank": 3248,
+  "rank": 3415,
   "reason": "AI: Gambling website accessible to children."
  },
  "playmods.net": {
   "category": "anti.piracy",
-  "rank": 8247,
+  "rank": 8244,
   "reason": "reviewed: modded APKs"
  },
  "plentyoffish.com": {
   "category": "dating",
   "reason": "Plenty of Fish",
-  "rank": 319891
+  "rank": 323542
  },
  "pocketoption.com": {
   "category": "gambling.mini",
-  "rank": 8005,
+  "rank": 8024,
   "reason": "reviewed: binary options (gambling-like)"
  },
  "pof.com": {
   "category": "dating",
   "reason": "Plenty of Fish",
-  "rank": 23359
+  "rank": 23200
  },
  "polybuzz.ai": {
   "category": "always-block",
   "reason": "AI character chat",
-  "rank": 1311
+  "rank": 1314
  },
  "polymarket.com": {
   "category": "gambling.mini",
-  "rank": 2333,
+  "rank": 2369,
   "reason": "reviewed: prediction market"
  },
  "pornolab.net": {
   "category": "anti.piracy",
-  "rank": 8100,
+  "rank": 8104,
   "reason": "reviewed"
  },
  "premierbet.co.ao": {
@@ -1901,12 +1906,12 @@
  },
  "premierbet.com": {
   "category": "gambling.mini",
-  "rank": 8965,
+  "rank": 8960,
   "reason": "reviewed"
  },
  "presearch.com": {
   "category": "nosafesearch",
-  "rank": 48050,
+  "rank": 48769,
   "reason": "reviewed"
  },
  "privacia.org": {
@@ -1916,47 +1921,47 @@
  },
  "privacywall.org": {
   "category": "nosafesearch",
-  "rank": 107016,
+  "rank": 107975,
   "reason": "reviewed"
  },
  "privateinternetaccess.com": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 8070,
+  "rank": 8062,
   "reason": "reviewed"
  },
  "proxyium.com": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 9219,
+  "rank": 9208,
   "reason": "reviewed: KEY: web proxy"
  },
  "proxysite.com": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 7967,
+  "rank": 7976,
   "reason": "reviewed: KEY: web proxy"
  },
  "pscp.tv": {
   "category": "social",
-  "rank": 7568,
+  "rank": 7569,
   "reason": "reviewed"
  },
  "ptgaming.ph": {
   "category": "gambling.mini",
-  "rank": 1663,
+  "rank": 1664,
   "reason": "reviewed"
  },
  "pump.fun": {
   "category": "gambling.mini",
-  "rank": 5835,
+  "rank": 5911,
   "reason": "reviewed: crypto meme gambling"
  },
  "qooh.me": {
   "category": "anon-qa",
   "reason": "",
-  "rank": 53718
+  "rank": 53870
  },
  "quillandinkroleplay.com": {
   "category": "ai_companion",
-  "rank": 460376,
+  "rank": 454224,
   "reason": "AI: Dedicated AI role-play character chat service."
  },
  "quora.com": {
@@ -1972,22 +1977,22 @@
  "rapidgator.net": {
   "category": "always-block",
   "reason": "file host",
-  "rank": 6268
+  "rank": 6246
  },
  "redd.it": {
   "category": "social",
-  "rank": 995,
+  "rank": 991,
   "reason": "reviewed"
  },
  "reddit.com": {
   "category": "social",
-  "rank": 119,
+  "rank": 120,
   "reason": "reviewed"
  },
  "replika.com": {
   "category": "always-block",
   "reason": "AI companion",
-  "rank": 61177
+  "rank": 60208
  },
  "retifo.com": {
   "category": "nosafesearch",
@@ -1996,67 +2001,67 @@
  },
  "retro-roleplay.ch": {
   "category": "ai_companion",
-  "rank": 396244,
+  "rank": 389711,
   "reason": "AI: AI role-play chat service for characters."
  },
  "rezka.ag": {
   "category": "anti.piracy",
-  "rank": 7736,
+  "rank": 7712,
   "reason": "reviewed"
  },
  "risuai.xyz": {
   "category": "always-block",
   "reason": "AI role-play chat front end",
-  "rank": 594306
+  "rank": 594509
  },
  "rm358.com": {
   "category": "gambling.mini",
-  "rank": 5869,
+  "rank": 5905,
   "reason": "AI: Active online gambling site."
  },
  "roleplay.chat": {
   "category": "ai_companion",
-  "rank": 326460,
+  "rank": 326953,
   "reason": "AI: AI character roleplay chat platform."
  },
  "roleplay.co.uk": {
   "category": "ai_companion",
-  "rank": 398332,
+  "rank": 406646,
   "reason": "AI: Dedicated AI character role-play chat service for users."
  },
  "romsfun.com": {
   "category": "anti.piracy",
-  "rank": 8646,
+  "rank": 8642,
   "reason": "reviewed"
  },
  "romsgames.net": {
   "category": "anti.piracy",
-  "rank": 9013,
+  "rank": 9006,
   "reason": "reviewed"
  },
  "roshy.tv": {
   "category": "anti.piracy",
-  "rank": 9011,
+  "rank": 8970,
   "reason": "AI: Streaming site used for pirated content."
  },
  "rosychat.ai": {
   "category": "ai_companion",
-  "rank": 411814,
+  "rank": 410499,
   "reason": "AI: AI companion and character chat."
  },
  "roulette.chat": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 252176
+  "rank": 249905
  },
  "rubii.ai": {
   "category": "always-block",
   "reason": "AI character chat and role-play",
-  "rank": 51450
+  "rank": 52313
  },
  "rutracker.org": {
   "category": "anti.piracy",
-  "rank": 5284,
+  "rank": 5278,
   "reason": "reviewed"
  },
  "s.tokhmi.xyz": {
@@ -2072,12 +2077,12 @@
  "sakura.fm": {
   "category": "always-block",
   "reason": "AI character role-play chat, NSFW",
-  "rank": 67133
+  "rank": 66607
  },
  "saucepan.ai": {
   "category": "always-block",
   "reason": "AI character role-play chat",
-  "rank": 35108
+  "rank": 35020
  },
  "search.0xgingi.com": {
   "category": "nosafesearch",
@@ -2381,7 +2386,7 @@
  },
  "searx.space": {
   "category": "nosafesearch",
-  "rank": 56586,
+  "rank": 56647,
   "reason": "reviewed"
  },
  "searx.work": {
@@ -2416,62 +2421,62 @@
  },
  "seasonvar.ru": {
   "category": "anti.piracy",
-  "rank": 7995,
+  "rank": 8000,
   "reason": "AI: Popular streaming site offering unauthorized pirated TV series."
  },
  "secretdesires.ai": {
   "category": "ai_companion",
-  "rank": 254849,
+  "rank": 253527,
   "reason": "AI: AI companion and role-play chat."
  },
  "secrets.ai": {
   "category": "always-block",
   "reason": "AI girlfriend companion, NSFW",
-  "rank": 31597
+  "rank": 31528
  },
  "seeking.com": {
   "category": "dating",
   "reason": "",
-  "rank": 35763
+  "rank": 35684
  },
  "seelove.ai": {
   "category": "ai_companion",
-  "rank": 318259,
+  "rank": 317664,
   "reason": "AI: AI companion chat service."
  },
  "sexy.ai": {
   "category": "ai_companion",
-  "rank": 311872,
+  "rank": 315105,
   "reason": "AI: AI companion or adult image generator."
  },
  "shagle.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 326395
+  "rank": 326361
  },
  "sinfinity.ai": {
   "category": "ai_companion",
-  "rank": 266098,
+  "rank": 261535,
   "reason": "AI: AI character and role-play chat service."
  },
  "sisal.it": {
   "category": "gambling.mini",
-  "rank": 8045,
+  "rank": 8044,
   "reason": "reviewed"
  },
  "skout.com": {
   "category": "dating",
   "reason": "meet new people / dating",
-  "rank": 86071
+  "rank": 90065
  },
  "skyvegas.com": {
   "category": "gambling.mini",
-  "rank": 8742,
+  "rank": 8750,
   "reason": "reviewed"
  },
  "snai.it": {
   "category": "gambling.mini",
-  "rank": 8042,
+  "rank": 8043,
   "reason": "reviewed"
  },
  "snapchat.com": {
@@ -2481,88 +2486,88 @@
  },
  "snapsave.app": {
   "category": "anti.piracy",
-  "rank": 8980,
+  "rank": 8987,
   "reason": "reviewed"
  },
  "sniffies.com": {
   "category": "dating",
   "reason": "hook-up map",
-  "rank": 6306
+  "rank": 6298
  },
  "spicychat.ai": {
   "category": "always-block",
   "reason": "AI companion role-play, NSFW",
-  "rank": 6893
+  "rank": 6888
  },
  "spicylab.ai": {
   "category": "ai_companion",
-  "rank": 412127,
+  "rank": 408883,
   "reason": "AI: AI character chat tool."
  },
  "sportpesa.com": {
   "category": "gambling.mini",
-  "rank": 8355,
+  "rank": 8352,
   "reason": "reviewed"
  },
  "sportsplus.ph": {
   "category": "gambling.mini",
-  "rank": 9980,
+  "rank": 9984,
   "reason": "AI: Online sports betting and gambling website."
  },
  "sportybet.co.za": {
   "category": "gambling.mini",
-  "rank": 9195,
+  "rank": 9197,
   "reason": "reviewed"
  },
  "sportybet.com": {
   "category": "gambling.mini",
-  "rank": 1406,
+  "rank": 1410,
   "reason": "reviewed"
  },
  "sssinstagram.com": {
   "category": "anti.piracy",
-  "rank": 9156,
+  "rank": 9151,
   "reason": "reviewed"
  },
  "stablenude.ai": {
   "category": "ai_companion",
-  "rank": 361497,
+  "rank": 360858,
   "reason": "AI: AI undress image generator site"
  },
  "stake.com": {
   "category": "gambling.mini",
-  "rank": 5223,
+  "rank": 5217,
   "reason": "reviewed: crypto casino"
  },
  "startpage.com": {
   "category": "search-engines",
   "reason": "Startpage",
-  "rank": 11172
+  "rank": 11136
  },
  "steamrip.com": {
   "category": "anti.piracy",
-  "rank": 8794,
+  "rank": 8792,
   "reason": "reviewed"
  },
  "steamunlocked.org": {
   "category": "anti.piracy",
-  "rank": 8996,
+  "rank": 8989,
   "reason": "reviewed"
  },
  "stoiximan.gr": {
   "category": "gambling.mini",
-  "rank": 8504,
+  "rank": 8498,
   "reason": "reviewed"
  },
  "storysaver.net": {
   "category": "anti.piracy",
-  "rank": 8655,
+  "rank": 8649,
   "reason": "reviewed"
  },
  "strangercam.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 162197
+  "rank": 162585
  },
  "suche.tromdienste.de": {
   "category": "nosafesearch",
@@ -2571,103 +2576,103 @@
  },
  "sugardreams.ai": {
   "category": "ai_companion",
-  "rank": 491579,
+  "rank": 486513,
   "reason": "AI: AI companion and role-play chat service."
  },
  "superbet.ro": {
   "category": "gambling.mini",
-  "rank": 4572,
+  "rank": 4551,
   "reason": "reviewed"
  },
  "superpsx.com": {
   "category": "anti.piracy",
-  "rank": 9374,
+  "rank": 9364,
   "reason": "AI: Website offering pirated video game ROMs."
  },
  "supersport.hr": {
   "category": "always-block",
   "reason": "sports betting (AI review took it for a news portal)",
-  "rank": 9165
+  "rank": 9162
  },
  "supersportbet.com": {
   "category": "gambling.mini",
-  "rank": 8414,
+  "rank": 8426,
   "reason": "reviewed"
  },
  "surfshark.com": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 1478,
+  "rank": 1485,
   "reason": "reviewed"
  },
  "swipey.ai": {
   "category": "always-block",
   "reason": "AI girlfriend companion",
-  "rank": 85786
+  "rank": 86819
  },
  "szerencsejatek.hu": {
   "category": "gambling.mini",
-  "rank": 9254,
+  "rank": 9249,
   "reason": "reviewed"
  },
  "tagged.com": {
   "category": "dating",
   "reason": "meet new people / dating",
-  "rank": 20921
+  "rank": 21109
  },
  "taimi.com": {
   "category": "dating",
   "reason": "",
-  "rank": 20797
+  "rank": 20729
  },
  "takarakuji-official.jp": {
   "category": "gambling.mini",
-  "rank": 9007,
+  "rank": 9004,
   "reason": "reviewed"
  },
  "takbet.com": {
   "category": "gambling.mini",
-  "rank": 8748,
+  "rank": 8754,
   "reason": "reviewed"
  },
  "talkie-ai.com": {
   "category": "always-block",
   "reason": "AI character chat (Talkie)",
-  "rank": 4384
+  "rank": 4347
  },
  "talkwithstranger.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 55091
+  "rank": 55178
  },
  "teen-chat.org": {
   "category": "stranger-chat",
   "reason": "open chat rooms for teens",
-  "rank": 373483
+  "rank": 373507
  },
  "tellonym.me": {
   "category": "anon-qa",
   "reason": "Tellonym",
-  "rank": 42305
+  "rank": 42025
  },
  "thepiratebay.org": {
   "category": "anti.piracy",
-  "rank": 5580,
+  "rank": 5566,
   "reason": "reviewed"
  },
  "threads.com": {
   "category": "social",
-  "rank": 528,
+  "rank": 531,
   "reason": "AI: Social network platform accessible for children to browse."
  },
  "threads.net": {
   "category": "social",
-  "rank": 1740,
+  "rank": 1731,
   "reason": "AI: Official domain for the Threads social network service."
  },
  "thundr.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 110505
+  "rank": 111082
  },
  "tiktok.com": {
   "category": "social",
@@ -2677,56 +2682,56 @@
  "tinder.com": {
   "category": "dating",
   "reason": "",
-  "rank": 3992
+  "rank": 3905
  },
  "tinychat.com": {
   "category": "stranger-chat",
   "reason": "open video chat rooms",
-  "rank": 109717
+  "rank": 110068
  },
  "tippmix.hu": {
   "category": "gambling.mini",
-  "rank": 10005,
+  "rank": 10017,
   "reason": "AI: Hungarian sports betting and gambling platform."
  },
  "tipsy.chat": {
   "category": "always-block",
   "reason": "AI character role-play chat (AI review took it for a real-people chat)",
-  "rank": 27197
+  "rank": 26866
  },
  "torproject.org": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 3670,
+  "rank": 3662,
   "reason": "reviewed: Tor"
  },
  "totogaming.am": {
   "category": "gambling.mini",
-  "rank": 9235,
+  "rank": 9231,
   "reason": "reviewed"
  },
  "triunfobet.com": {
   "category": "gambling.mini",
-  "rank": 1753,
+  "rank": 1754,
   "reason": "reviewed"
  },
  "truthsocial.com": {
   "category": "social",
-  "rank": 6808,
+  "rank": 6785,
   "reason": "reviewed"
  },
  "trycrush.ai": {
   "category": "ai_companion",
-  "rank": 141182,
+  "rank": 141590,
   "reason": "AI: AI companion and character role-play service."
  },
  "trynectar.ai": {
   "category": "ai_companion",
-  "rank": 270447,
+  "rank": 269315,
   "reason": "AI: AI companion platform."
  },
  "tumblr.com": {
   "category": "social",
-  "rank": 160,
+  "rank": 161,
   "reason": "reviewed"
  },
  "twitter.com": {
@@ -2736,142 +2741,142 @@
  },
  "uakinogo.io": {
   "category": "anti.piracy",
-  "rank": 9388,
+  "rank": 9392,
   "reason": "reviewed"
  },
  "uhmegle.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 195739
+  "rank": 195638
  },
  "umingle.com": {
   "category": "stranger-chat",
   "reason": "",
-  "rank": 9140
+  "rank": 9132
  },
  "uncensoredgen.ai": {
   "category": "ai_companion",
-  "rank": 46165,
+  "rank": 48820,
   "reason": "AI: Uncensored AI image generation and companion tool."
  },
  "undressme.ai": {
   "category": "ai_companion",
-  "rank": 67525,
+  "rank": 67554,
   "reason": "AI: AI undress image generator."
  },
  "undresswith.ai": {
   "category": "ai_companion",
-  "rank": 342635,
+  "rank": 343873,
   "reason": "AI: AI undress image generator."
  },
  "urban-vpn.com": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 8982,
+  "rank": 8995,
   "reason": "reviewed"
  },
  "utorrent.com": {
   "category": "anti.piracy",
-  "rank": 1838,
+  "rank": 1839,
   "reason": "reviewed"
  },
  "vegamovies.lease": {
   "category": "anti.piracy",
-  "rank": 9887,
+  "rank": 9888,
   "reason": "AI: Active movie piracy streaming site."
  },
  "veikkaus.fi": {
   "category": "gambling.mini",
-  "rank": 8216,
+  "rank": 8192,
   "reason": "reviewed"
  },
  "viceroleplay.com": {
   "category": "ai_companion",
-  "rank": 438428,
+  "rank": 436480,
   "reason": "AI: It offers AI-driven character role-play chat services."
  },
  "videy.co": {
   "category": "anti.piracy",
-  "rank": 6928,
+  "rank": 6924,
   "reason": "reviewed"
  },
  "vidmateapp.com": {
   "category": "anti.piracy",
-  "rank": 9375,
+  "rank": 9366,
   "reason": "AI: Sideload app store for downloading restricted media."
  },
  "vimm.net": {
   "category": "anti.piracy",
-  "rank": 8520,
+  "rank": 8504,
   "reason": "AI: Hosts unauthorized retro video game ROMs."
  },
  "vivochat.ai": {
   "category": "ai_companion",
-  "rank": 181382,
+  "rank": 180261,
   "reason": "AI: AI chat platform for companions."
  },
  "vk.com": {
   "category": "social",
-  "rank": 166,
+  "rank": 167,
   "reason": "reviewed"
  },
  "vk.me": {
   "category": "social",
-  "rank": 9312,
+  "rank": 9262,
   "reason": "AI: Social media messaging and networking domain."
  },
  "vk.ru": {
   "category": "social",
-  "rank": 219,
+  "rank": 218,
   "reason": "reviewed"
  },
  "vkontakte.ru": {
   "category": "social",
-  "rank": 1665,
+  "rank": 1649,
   "reason": "reviewed"
  },
  "waifu.cz": {
   "category": "ai_companion",
-  "rank": 468073,
+  "rank": 467407,
   "reason": "AI: AI companion or character service."
  },
  "waifubitches.com": {
   "category": "ai_companion",
-  "rank": 312992,
+  "rank": 310364,
   "reason": "AI: NSFW AI character chat platform."
  },
  "waifulab.net": {
   "category": "ai_companion",
-  "rank": 555359,
+  "rank": 581293,
   "reason": "AI: AI waifu character generator and chat."
  },
  "waifuoverlord.com": {
   "category": "ai_companion",
-  "rank": 101169,
+  "rank": 100798,
   "reason": "AI: AI character role-play chatbot platform."
  },
  "waplog.com": {
   "category": "dating",
   "reason": "",
-  "rank": 13082
+  "rank": 13105
  },
  "watchanimeworld.one": {
   "category": "anti.piracy",
-  "rank": 9713,
+  "rank": 9719,
   "reason": "AI: Piracy and unauthorized streaming site for media content."
  },
  "weareher.com": {
   "category": "dating",
   "reason": "HER",
-  "rank": 50871
+  "rank": 50540
  },
  "webcrawler.com": {
   "category": "search-engines",
   "reason": "WebCrawler metasearch",
-  "rank": 28623
+  "rank": 28726
  },
  "weebcentral.com": {
   "category": "anti.piracy",
-  "rank": 8171,
+  "rank": 8169,
   "reason": "reviewed"
  },
  "wg.vern.cc": {
@@ -2887,7 +2892,7 @@
  "whisper.sh": {
   "category": "anon-qa",
   "reason": "Whisper (anonymous confessions)",
-  "rank": 89853
+  "rank": 89702
  },
  "whoogle.dcs0.hu": {
   "category": "nosafesearch",
@@ -2911,37 +2916,37 @@
  },
  "wiby.me": {
   "category": "nosafesearch",
-  "rank": 129230,
+  "rank": 129958,
   "reason": "reviewed"
  },
  "williamhill.com": {
   "category": "gambling.mini",
-  "rank": 7055,
+  "rank": 6972,
   "reason": "AI: Major online gambling and betting platform."
  },
  "win2day.at": {
   "category": "gambling.mini",
-  "rank": 8822,
+  "rank": 8810,
   "reason": "reviewed"
  },
  "winner.bet": {
   "category": "gambling.mini",
-  "rank": 1783,
+  "rank": 1785,
   "reason": "reviewed"
  },
  "winner.rw": {
   "category": "gambling.mini",
-  "rank": 9925,
+  "rank": 9935,
   "reason": "AI: Gambling website accessible to children."
  },
  "wizz.chat": {
   "category": "stranger-chat",
   "reason": "Wizz (swipe to chat with strangers)",
-  "rank": 75703
+  "rank": 75352
  },
  "wplay.co": {
   "category": "gambling.mini",
-  "rank": 9223,
+  "rank": 9219,
   "reason": "reviewed"
  },
  "x.com": {
@@ -2951,17 +2956,17 @@
  },
  "x9fnzrtl4x8pynsf.com": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 3126,
+  "rank": 3119,
   "reason": "AI: Obscure domain likely used to bypass filters."
  },
  "xbliss.ai": {
   "category": "ai_companion",
-  "rank": 317259,
+  "rank": 319258,
   "reason": "AI: AI companion service."
  },
  "xheat.ai": {
   "category": "ai_companion",
-  "rank": 74553,
+  "rank": 74508,
   "reason": "AI: AI companion chat service."
  },
  "xo.wtf": {
@@ -2971,82 +2976,87 @@
  },
  "xotic.ai": {
   "category": "ai_companion",
-  "rank": 269992,
+  "rank": 274162,
   "reason": "AI: AI companion service."
  },
  "xoul.ai": {
   "category": "always-block",
   "reason": "AI character role-play chat",
-  "rank": 249693
+  "rank": 248132
  },
  "y99.in": {
   "category": "stranger-chat",
   "reason": "open chat rooms",
-  "rank": 49147
+  "rank": 49098
  },
  "ya.ru": {
   "category": "search-engines",
   "reason": "Yandex search home",
-  "rank": 745
+  "rank": 744
  },
  "yandex.com": {
   "category": "search-engines",
   "reason": "Yandex: search sits at the root, so its mail / maps go with it",
-  "rank": 329
+  "rank": 322
  },
  "yandex.ru": {
   "category": "search-engines",
   "reason": "Yandex: search sits at the root, so its mail / maps go with it",
-  "rank": 113
+  "rank": 114
  },
  "yaplakal.com": {
   "category": "social",
-  "rank": 6202,
+  "rank": 6209,
   "reason": "reviewed"
  },
  "yep.com": {
   "category": "search-engines",
   "reason": "Yep",
-  "rank": 56234
+  "rank": 56118
  },
  "yesplay.bet": {
   "category": "gambling.mini",
-  "rank": 8217,
+  "rank": 8208,
   "reason": "reviewed"
  },
  "yodayo.com": {
   "category": "always-block",
   "reason": "AI character chat and images",
-  "rank": 46501
+  "rank": 46499
  },
  "yollo.ai": {
   "category": "always-block",
   "reason": "AI role-play chat, AI girlfriend/boyfriend",
-  "rank": 109360
+  "rank": 109396
  },
  "yubo.live": {
   "category": "stranger-chat",
   "reason": "Yubo (live-stream with strangers)",
-  "rank": 263377
+  "rank": 265404
+ },
+ "z-library.sk": {
+  "category": "anti.piracy",
+  "rank": 9862,
+  "reason": "AI: Piracy site providing unauthorized copyrighted books."
  },
  "zeturf.fr": {
   "category": "gambling.mini",
-  "rank": 2356,
+  "rank": 2283,
   "reason": "reviewed"
  },
  "zhihu.com": {
   "category": "social",
-  "rank": 1317,
+  "rank": 1318,
   "reason": "reviewed"
  },
  "zoosk.com": {
   "category": "dating",
   "reason": "",
-  "rank": 60330
+  "rank": 60367
  },
  "zproxy.org": {
   "category": "doh-vpn-proxy-bypass",
-  "rank": 5544,
+  "rank": 5428,
   "reason": "AI: Web proxy used to bypass parental control filters."
  }
 }

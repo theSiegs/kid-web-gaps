@@ -177,6 +177,7 @@ roleplayerguild.com  # AI: Human roleplaying forum.
 roleplaygateway.com  # AI: Human roleplaying forum.
 roleplayrepublic.com  # AI: Human roleplay directory and community.
 roleplayrp.com  # AI: Human roleplay community.
+rotowire.com  # AI: Sports news and fantasy sports analysis.
 sc-cdn.net  # CDN / API / tracking host of a social network (not navigated)
 sc-gw.com  # CDN / API / tracking host of a social network (not navigated)
 sc-static.net  # CDN / API / tracking host of a social network (not navigated)

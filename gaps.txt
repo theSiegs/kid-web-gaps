@@ -1,4 +1,4 @@
-# kid-web-gaps 2026-12-27: 610 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2026-12-28: 612 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list and
 # hand-curated search engines, dating, anonymous Q&A and stranger-chat sites.
@@ -73,6 +73,7 @@ bet9ja.com
 betano.pe
 betcity.ru
 betclic.ci
+betfair.com
 betflag.it
 betika.com
 betking.com
@@ -609,6 +610,7 @@ yesplay.bet
 yodayo.com
 yollo.ai
 yubo.live
+z-library.sk
 zeturf.fr
 zhihu.com
 zoosk.com
