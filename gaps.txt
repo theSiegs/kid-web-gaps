@@ -1,4 +1,4 @@
-# kid-web-gaps 2026-12-30: 615 domains Chrome's explicit-site filter doesn't cover.
+# kid-web-gaps 2027-01-01: 616 domains Chrome's explicit-site filter doesn't cover.
 # Built from HaGeZi DNS blocklists (GPL-3.0, github.com/hagezi/dns-blocklists) ranked with the Tranco list
 # (tranco-list.eu), plus reviewed AI companion / role-play chat sites found in the Tranco list and
 # hand-curated search engines, dating, anonymous Q&A and stranger-chat sites.
@@ -71,7 +71,6 @@ bet365.it
 bet88.ph
 bet9ja.com
 betano.pe
-betcity.ru
 betclic.ci
 betfair.com
 betflag.it
@@ -219,7 +218,6 @@ golove.ai
 goojara.to
 gptgirlfriend.online
 grass.io
-greentrafsa.com
 grep.vim.wtf
 grindr.com
 gzone.ph
@@ -409,6 +407,7 @@ rezka.ag
 risuai.xyz
 rm358.com
 rochat.ai
+roleplay.ax
 roleplay.chat
 roleplay.co.uk
 romsfun.com
@@ -490,6 +489,7 @@ searxng.cups.moe
 searxng.nicfab.eu
 searxng.no-logs.com
 seasonvar.ru
+sec-tunnel.com
 secretdesires.ai
 secrets.ai
 seeking.com
@@ -548,6 +548,7 @@ tippmix.hu
 tipsy.chat
 torproject.org
 totogaming.am
+transmissionbt.com
 triunfobet.com
 truthsocial.com
 trycrush.ai
